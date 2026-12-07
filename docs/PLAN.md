@@ -32,54 +32,54 @@ Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a com
 - [x] Order ticket with validation messages; account strip
 - [x] Session report, equity curve, trade table, share link, blind mode reveal
 - [x] URL state; sessions kept in local storage
-- [ ] Home page around the Player: how it works, rules in brief, FAQ
+- [x] Home page around the Player: how it works, rules in brief, FAQ
 - [x] Verified in the running app with `next-dev-loop`, and by hand against worked example 3
-- [ ] Commit: the Player works
+- [x] Commit: the Player works
 
 ## M4 · Pairs and scenarios
 - [x] `src/lib/stats.ts`: range, largest daily moves, yearly table; tests
-- [ ] `/pairs` hub and `/pairs/[pair]` for the 14 pairs
-- [ ] `src/data/scenarios.ts` with sourced facts; `/scenarios` hub and `/scenarios/[slug]`
-- [ ] Scenario: Swiss franc 2015
-- [ ] Scenario: Brexit vote 2016
-- [ ] Scenario: euro parity 2022
-- [ ] Scenario: yen carry unwind 2024
-- [ ] Scenario: financial crisis 2008
-- [ ] Scenario: euro low 2000
-- [ ] Scenario: dash for dollars 2020
-- [ ] Scenario: pound and the mini-budget 2022
-- [ ] Commit: pairs and scenarios
+- [x] `/pairs` hub and `/pairs/[pair]` for the 14 pairs
+- [x] `src/data/scenarios.ts` with sourced facts; `/scenarios` hub and `/scenarios/[slug]`
+- [x] Scenario: Swiss franc 2015
+- [x] Scenario: Brexit vote 2016
+- [x] Scenario: euro parity 2022
+- [x] Scenario: yen carry unwind 2024
+- [x] Scenario: financial crisis 2008
+- [x] Scenario: euro low 2000
+- [x] Scenario: dash for dollars 2020
+- [x] Scenario: pound and the mini-budget 2022
+- [x] Commit: pairs and scenarios
 
 ## M5 · Calculators
 - [x] `src/lib/calc.ts` with tests against the spec's worked examples
-- [ ] Position size, pip value, margin, risk-reward pages with formula, examples and FAQ
-- [ ] `/calculators` hub
-- [ ] Commit: calculators
+- [x] Position size, pip value, margin, risk-reward pages with formula, examples and FAQ
+- [x] `/calculators` hub
+- [x] Commit: calculators
 
 ## M6 · Guides and monetization plumbing
 - [x] Affiliate registry and `AffiliateLink`; disclosure component on pages with links
-- [ ] `AdSlot` in the agreed positions, rendering nothing while unconfigured; `ads.txt` route
+- [x] `AdSlot` in the agreed positions, rendering nothing while unconfigured; `ads.txt` route
 - [x] Guide template, `/guides` hub
-- [ ] Guide 1: How to practise forex trading without risking money
-- [ ] Guide 2: What bar replay is and how to practise with it
-- [ ] Guide 3: Forex replay and backtesting tools compared
-- [ ] Guide 4: The 1% rule worked out
-- [ ] Guide 5: What a pip is and what it is worth
+- [x] Guide 1: How to practise forex trading without risking money
+- [x] Guide 2: What bar replay is and how to practise with it
+- [x] Guide 3: Forex replay and backtesting tools compared
+- [x] Guide 4: The 1% rule worked out
+- [x] Guide 5: What a pip is and what it is worth
 - [x] Guide 6: Leverage and margin
-- [ ] Guide 7: Risk-reward and win rate
-- [ ] Guide 8: Drawdown and recovery
-- [ ] Guide 9: Who trades forex
-- [ ] Guide 10: How many retail forex traders lose money
-- [ ] Guide 11: How to read a replay session report
-- [ ] `/advertise`; newsletter component prepared and off
+- [x] Guide 7: Risk-reward and win rate
+- [x] Guide 8: Drawdown and recovery
+- [x] Guide 9: Who trades forex
+- [x] Guide 10: How many retail forex traders lose money
+- [x] Guide 11: How to read a replay session report
+- [x] `/advertise`; newsletter component prepared and off
 - [ ] Internal links between guides, calculators, scenarios and the Player
 - [ ] Commit: guides, monetization ready and switched off
 
 ## M7 · Trust and search
-- [ ] Methodology, About, Editorial policy, Contact, Privacy, Terms, Disclosure
+- [x] Methodology, About, Editorial policy, Contact, Privacy, Terms, Disclosure
 - [ ] `seo` and `seo-geo` companion skills read; per-page titles, descriptions, canonicals and share image; sitemap, robots, RSS, JSON-LD, `llms.txt`
-- [ ] Unknown addresses return 404, including an unknown slug under each dynamic route
-- [ ] Analytics component
+- [x] Unknown addresses return 404, including an unknown slug under each dynamic route
+- [x] Analytics component
 - [ ] Verified in the running app with `next-dev-loop`
 - [ ] Commit: trust pages and search plumbing
 

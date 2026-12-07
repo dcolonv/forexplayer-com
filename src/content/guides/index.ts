@@ -11,6 +11,7 @@ import { guide as riskRewardAndWinRate } from "./risk-reward-and-win-rate";
 import { guide as drawdownAndRecovery } from "./drawdown-and-recovery";
 import { guide as whoTradesForex } from "./who-trades-forex";
 import { guide as howManyForexTradersLoseMoney } from "./how-many-forex-traders-lose-money";
+import slugs from "@/data/slugs.json";
 import type { Guide } from "./types";
 
 export const guides: Guide[] = [
@@ -26,6 +27,11 @@ export const guides: Guide[] = [
   whoTradesForex,
   howManyForexTradersLoseMoney,
 ];
+
+// next.config.ts reads src/data/slugs.json to send unknown addresses to a 404. Fail the build if it drifts.
+if ([...slugs.guides].sort().join() !== guides.map((g) => g.slug).sort().join()) {
+  throw new Error("src/data/slugs.json does not list the same guides as src/content/guides/index.ts");
+}
 
 export function guideBySlug(slug: string): Guide | undefined {
   return guides.find((g) => g.slug === slug);

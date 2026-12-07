@@ -4,7 +4,7 @@ import { SPEEDS } from "@/components/player/state";
 import { pairById } from "@/data/pairs";
 import { advance, DEFAULT_LENGTH, DEFAULT_LEVERAGE, newSession, openPosition } from "@/lib/engine";
 import { indexOf, pipsText, rateText } from "@/lib/figures.server";
-import { fmtDate, fmtMoney, fmtNumber, fmtR } from "@/lib/format";
+import { fmtDate, fmtMoney, fmtR } from "@/lib/format";
 import { dataset, getSeries } from "@/lib/rates.server";
 import { WINDOW } from "@/lib/series";
 import type { Guide } from "./types";
@@ -88,7 +88,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            In everyday use the two words overlap, and several products sell replay under the name backtesting. The
+            In everyday use the two words overlap, and some products sell replay under the name backtesting. The
             useful distinction is who makes the decisions.
           </p>
           <div className="table-wrap">
@@ -113,8 +113,8 @@ export const guide: Guide = {
                   <td>The rule</td>
                 </tr>
                 <tr>
-                  <th scope="row">Trades per hour of work</th>
-                  <td>Tens</td>
+                  <th scope="row">How many trades it covers</th>
+                  <td>As many as you can decide by hand</td>
                   <td>As many as the history holds</td>
                 </tr>
                 <tr>

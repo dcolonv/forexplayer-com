@@ -232,8 +232,8 @@ export const guide: Guide = {
         <>
           <p>
             <Link href="/">The Player</Link> is replay with nothing to set up: no account, no download, no payment. It
-            holds {fmtNumber(dataset.days)} days of rates for {pairs.length} currency pairs, from{" "}
-            {fmtDate(dataset.firstDate)} to {fmtDate(dataset.lastDate)}, and draws {WINDOW} days of history before the
+            holds up to {fmtNumber(dataset.days)} days of rates for each of {pairs.length} currency pairs, the longest
+            running from {fmtDate(dataset.firstDate)} to {fmtDate(dataset.lastDate)}, and draws {WINDOW} days of history before the
             first day you play.
           </p>
           <p>
@@ -251,7 +251,7 @@ export const guide: Guide = {
   faq: [
     {
       question: "Can I practise forex trading without opening an account?",
-      answer: `Yes. Forex Player replays ${fmtNumber(dataset.days)} days of daily exchange rates for ${pairs.length} currency pairs in the browser, with a paper account of ${fmtMoney(START_BALANCE, "USD", 0)}, and asks for no account, download or payment.`,
+      answer: `Yes. Forex Player replays up to ${fmtNumber(dataset.days)} days of daily exchange rates for each of ${pairs.length} currency pairs in the browser, with a paper account of ${fmtMoney(START_BALANCE, "USD", 0)}, and asks for no account, download or payment.`,
     },
     {
       question: "Is replay or a demo account better for practice?",

@@ -1,0 +1,25 @@
+{
+  "guides": [
+    "practise-forex-without-money",
+    "what-is-bar-replay",
+    "forex-replay-tools-compared",
+    "reading-your-session-report",
+    "position-sizing-one-percent-rule",
+    "pips-and-pip-value",
+    "leverage-and-margin",
+    "risk-reward-and-win-rate",
+    "drawdown-and-recovery",
+    "who-trades-forex",
+    "how-many-forex-traders-lose-money"
+  ],
+  "scenarios": [
+    "swiss-franc-2015",
+    "brexit-vote-2016",
+    "euro-parity-2022",
+    "yen-carry-unwind-2024",
+    "financial-crisis-2008",
+    "euro-low-2000",
+    "dash-for-dollars-2020",
+    "pound-mini-budget-2022"
+  ]
+}
