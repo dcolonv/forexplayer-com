@@ -24,6 +24,23 @@ export type Series = {
   q2u: number[] | null;
 };
 
+/**
+ * A slice of a series passed from the server to the Player so it can draw its first
+ * frame in the page's HTML. The browser loads the full series afterwards.
+ */
+export type SeriesWindow = {
+  pair: string;
+  /** Index, in the full series, of the first element of the arrays below. */
+  from: number;
+  /** Length of the full series. */
+  total: number;
+  firstDate: string;
+  lastDate: string;
+  offsets: number[];
+  rates: number[];
+  q2u: number[] | null;
+};
+
 export function toSeries(raw: RawSeries): Series {
   return { pair: raw.pair, offsets: raw.d, rates: raw.r, q2u: raw.q ?? null };
 }

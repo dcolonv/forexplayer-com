@@ -42,3 +42,6 @@ next-env.d.ts
 
 # agent skills (restore with: npx skills experimental_install)
 .claude/skills/
+
+# screenshots and audit output
+shots/

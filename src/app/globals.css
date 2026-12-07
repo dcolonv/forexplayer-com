@@ -94,6 +94,10 @@ body {
   margin-top: 1.1em;
 }
 
+.prose > :first-child {
+  margin-top: 0;
+}
+
 .prose h2 {
   font-family: var(--font-display);
   font-stretch: 108%;

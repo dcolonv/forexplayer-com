@@ -17,7 +17,7 @@ import USDJPY from "../../public/data/rates/USDJPY.json";
 import USDMXN from "../../public/data/rates/USDMXN.json";
 import USDZAR from "../../public/data/rates/USDZAR.json";
 import latest from "@/data/generated/latest.json";
-import { dateAt, toSeries, WINDOW, type RawSeries, type Series } from "./series";
+import { dateAt, toSeries, WINDOW, type RawSeries, type Series, type SeriesWindow } from "./series";
 
 const raw: Record<string, RawSeries> = {
   AUDJPY,
@@ -56,23 +56,7 @@ export const dataset = {
   sourceUrl: latest.source,
 };
 
-/**
- * The slice of a series the Player needs to draw its first frame on the server:
- * the chart window ending at `index`. The browser loads the full series afterwards.
- */
-export type SeriesWindow = {
-  pair: string;
-  /** Index, in the full series, of the first element of the arrays below. */
-  from: number;
-  /** Length of the full series. */
-  total: number;
-  firstDate: string;
-  lastDate: string;
-  offsets: number[];
-  rates: number[];
-  q2u: number[] | null;
-};
-
+/** The slice the Player needs to draw its first frame on the server: the chart window ending at `index`. */
 export function seriesWindow(series: Series, index: number, before = WINDOW): SeriesWindow {
   const from = Math.max(0, index - before);
   const to = index + 1;

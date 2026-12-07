@@ -3,41 +3,41 @@
 Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a commit, and a push. Tick items as they are finished; this file is how an interrupted run knows where to pick up.
 
 ## M0 · Scaffold
-- [ ] Scaffold with `npx create-next-app@latest` into the repository; untouched scaffold builds
-- [ ] Install the companion skills (`install_skills.py`); `skills-lock.json` present
-- [ ] Read the bundled framework docs listed in the build guide, then the React companion skills
-- [ ] `agent-browser` CLI available; `next dev` running and `next-dev-loop` preflight passes
-- [ ] `src/site.config.ts` with name, `https://forexplayer.com`, language, nav, empty monetization IDs
+- [x] Scaffold with `npx create-next-app@latest` into the repository; untouched scaffold builds
+- [x] Install the companion skills (`install_skills.py`); `skills-lock.json` present
+- [x] Read the bundled framework docs listed in the build guide, then the React companion skills
+- [x] `agent-browser` CLI available; `next dev` running and `next-dev-loop` preflight passes
+- [x] `src/site.config.ts` with name, `https://forexplayer.com`, language, nav, empty monetization IDs
 - [ ] Remove scaffold leftovers; `CLAUDE.md` with project conventions
-- [ ] Commit: scaffold
+- [x] Commit: scaffold
 
 ## M1 · Data
-- [ ] `data/ecb/eurofxref-hist.csv` committed with its source and date
-- [ ] `scripts/build-data.mjs`: parse the CSV, build the 14 pairs with `q2u`, write `public/data/rates/<PAIR>.json` and `src/data/generated/latest.json`
-- [ ] `pnpm data:update` downloads the current file and regenerates
-- [ ] `src/data/pairs.ts` (pair list, pip sizes, default spreads) and `src/lib/rates.ts` (server-side loading)
-- [ ] Tests: cross rates, rounding, `q2u`, the rates used in the spec's worked examples
-- [ ] Commit: data pipeline
+- [x] `data/ecb/eurofxref-hist.csv` committed with its source and date
+- [x] `scripts/build-data.mjs`: parse the CSV, build the 14 pairs with `q2u`, write `public/data/rates/<PAIR>.json` and `src/data/generated/latest.json`
+- [x] `pnpm data:update` downloads the current file and regenerates
+- [x] `src/data/pairs.ts` (pair list, pip sizes, default spreads) and `src/lib/rates.ts` (server-side loading)
+- [x] Tests: cross rates, rounding, `q2u`, the rates used in the spec's worked examples
+- [x] Commit: data pipeline
 
 ## M2 · Identity and layout
-- [ ] Theme tokens (palette, type, spacing) and fonts (Archivo, IBM Plex Sans, IBM Plex Mono)
-- [ ] Header with wordmark and nav, footer with attribution and risk statement, page container, prose layout
+- [x] Theme tokens (palette, type, spacing) and fonts (Archivo, IBM Plex Sans, IBM Plex Mono)
+- [x] Header with wordmark and nav, footer with attribution and risk statement, page container, prose layout
 - [ ] Favicon, app icon, Open Graph image
 - [ ] Commit: layout and identity
 
 ## M3 · The Player
-- [ ] `src/lib/engine.ts`: sizing, fills, levels, daily evaluation, close-out, zero floor, session statistics
-- [ ] Tests covering the four worked examples and the edge cases in the spec
-- [ ] Chart (SVG, server-drawn for the default state), transport controls, keyboard shortcuts
-- [ ] Order ticket with validation messages; account strip
-- [ ] Session report, equity curve, trade table, share link, blind mode reveal
-- [ ] URL state; sessions kept in local storage
+- [x] `src/lib/engine.ts`: sizing, fills, levels, daily evaluation, close-out, zero floor, session statistics
+- [x] Tests covering the four worked examples and the edge cases in the spec
+- [x] Chart (SVG, server-drawn for the default state), transport controls, keyboard shortcuts
+- [x] Order ticket with validation messages; account strip
+- [x] Session report, equity curve, trade table, share link, blind mode reveal
+- [x] URL state; sessions kept in local storage
 - [ ] Home page around the Player: how it works, rules in brief, FAQ
-- [ ] Verified in the running app with `next-dev-loop`, and by hand against worked example 3
+- [x] Verified in the running app with `next-dev-loop`, and by hand against worked example 3
 - [ ] Commit: the Player works
 
 ## M4 · Pairs and scenarios
-- [ ] `src/lib/stats.ts`: range, largest daily moves, yearly table; tests
+- [x] `src/lib/stats.ts`: range, largest daily moves, yearly table; tests
 - [ ] `/pairs` hub and `/pairs/[pair]` for the 14 pairs
 - [ ] `src/data/scenarios.ts` with sourced facts; `/scenarios` hub and `/scenarios/[slug]`
 - [ ] Scenario: Swiss franc 2015
@@ -51,21 +51,21 @@ Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a com
 - [ ] Commit: pairs and scenarios
 
 ## M5 · Calculators
-- [ ] `src/lib/calc.ts` with tests against the spec's worked examples
+- [x] `src/lib/calc.ts` with tests against the spec's worked examples
 - [ ] Position size, pip value, margin, risk-reward pages with formula, examples and FAQ
 - [ ] `/calculators` hub
 - [ ] Commit: calculators
 
 ## M6 · Guides and monetization plumbing
-- [ ] Affiliate registry and `AffiliateLink`; disclosure component on pages with links
+- [x] Affiliate registry and `AffiliateLink`; disclosure component on pages with links
 - [ ] `AdSlot` in the agreed positions, rendering nothing while unconfigured; `ads.txt` route
-- [ ] Guide template, `/guides` hub
+- [x] Guide template, `/guides` hub
 - [ ] Guide 1: How to practise forex trading without risking money
 - [ ] Guide 2: What bar replay is and how to practise with it
 - [ ] Guide 3: Forex replay and backtesting tools compared
 - [ ] Guide 4: The 1% rule worked out
 - [ ] Guide 5: What a pip is and what it is worth
-- [ ] Guide 6: Leverage and margin
+- [x] Guide 6: Leverage and margin
 - [ ] Guide 7: Risk-reward and win rate
 - [ ] Guide 8: Drawdown and recovery
 - [ ] Guide 9: Who trades forex

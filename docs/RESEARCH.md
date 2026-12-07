@@ -74,3 +74,13 @@ Facts read from each source's own page on 2026-12-07, kept so a later session do
 8. **Mini-budget.** Growth Plan delivered 23 September 2022 (https://www.gov.uk/government/publications/the-growth-plan-2022-documents). Reuters, 26 September: sterling fell "as much as 4.9% to an all-time nadir of $1.0327" (https://finance.yahoo.com/news/forex-sterling-crumbles-record-low-055245681.html). Bank of England, 28 September 2022: "the Bank will carry out temporary purchases of long-dated UK government bonds from 28 September" (https://www.bankofengland.co.uk/news/2022/september/bank-of-england-announces-gilt-market-operation).
 
 Not verified: the clock time of the SNB announcement, the time the referendum result was declared, and the month the euro was last below parity before 2022.
+
+## Read later on 2026-12-07 (for the scenarios and the home page)
+
+- ECB reference rates page: "The reference rates are usually updated at around 16:00 CET every working day, except on TARGET closing days. They are based on the daily concertation procedure between central banks across Europe, which normally takes place around 14:10 CET. The reference rates are published for information purposes only. Using the rates for transaction purposes is strongly discouraged." https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+- ECB key interest rates table: the rise effective 27 July 2022 was the first since 13 July 2011. https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+- Fed, 16 December 2008: "decided today to establish a target range for the federal funds rate of 0 to 1/4 percent". https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm
+- Fed, 19 March 2020: the new swap lines "are designed to help lessen strains in global U.S. dollar funding markets". Same URL as in scenario 7.
+- BIS Bulletin 90: "The market turbulence and carry trade unwind of August 2024". https://www.bis.org/publ/bisbull90.htm
+- BBC referendum results page also carries the vote counts (Leave 17,410,742, Remain 16,141,241) and turnout 72.2%.
+- From the dataset: EUR/USD was last below 1.0000 before 2022 on 2002-12-05; in 2022 it was below 1.0000 on 47 published days, from 2022-08-23 to 2022-11-10.

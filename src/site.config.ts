@@ -29,8 +29,18 @@ export const site = {
   // page source), so they belong here and not in environment variables.
   // docs/MONETIZATION.md says what to sign up for and what each line switches on.
   monetization: {
-    /** Google AdSense publisher ID, "ca-pub-0000000000000000". Turns on ad slots and /ads.txt. */
+    /** Google AdSense publisher ID, "ca-pub-0000000000000000". Loads the ad script and turns on /ads.txt. */
     adsenseClient: "",
+    /**
+     * Ad unit IDs from the AdSense dashboard, one per position. A position with no ID
+     * renders nothing. With only `adsenseClient` set, AdSense "Auto ads" can still run.
+     */
+    adSlots: {
+      "below-report": "",
+      "guide-mid": "",
+      "guide-end": "",
+      "page-end": "",
+    } as Record<string, string>,
     /**
      * Your own tracking link for each affiliate program, exactly as the program's
      * dashboard gives it. While a value is empty the plain product link is used.
