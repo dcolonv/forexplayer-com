@@ -10,6 +10,7 @@ const groups: { title: string; links: { href: string; label: string }[] }[] = [
       { href: "/", label: "The Player" },
       { href: "/scenarios", label: "Scenarios" },
       { href: "/pairs", label: "Currency pairs" },
+      { href: "/agents", label: "Test an AI agent" },
     ],
   },
   {

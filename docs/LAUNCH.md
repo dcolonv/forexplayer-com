@@ -32,9 +32,10 @@ Forex Player is a free replay simulator for currency trading practice. It plays 
 | Calculators | 4 (position size, pip value, margin, risk-reward), hub at `/calculators` |
 | Guides | 11, hub at `/guides` |
 | Forex 101 | `/forex-101`: a beginner's course in twelve chapters with a quote exercise, a glossary and the Player. Added on 2026-12-07, after launch |
+| Agent API | `/agents` documents a free JSON API (`/api/v1`) and an MCP server (`/mcp`) that let an AI agent trade the same replays one day at a time, with blind mode and a shareable run page (`/agents/run`). Added on 2026-12-07, after launch |
 | Trust pages | About, How the Player works, Editorial policy, Contact, Privacy, Terms, Disclosure, Advertise |
 
-51 pages in the sitemap.
+52 pages in the sitemap.
 
 ## 3. Changing the site
 
@@ -59,6 +60,7 @@ Forex Player is a free replay simulator for currency trading practice. It plays 
 - [ ] About a month after DNS is live: ask ChatGPT, Perplexity, Copilot and Google the questions this site answers ("how many retail forex traders lose money", "what happened to EUR/CHF on 15 January 2015", "how do I calculate forex position size") and note whether it is cited; repeat every few months
 - [ ] Check the structured data of the home page, a guide and a calculator in Google's Rich Results Test (https://search.google.com/test/rich-results) and the Schema.org validator (https://validator.schema.org/)
 - [ ] Check the Vercel Analytics tab shows visits. Analytics is enabled and the script loads; whether views reach the dashboard could not be checked from here.
+- [ ] Run the curl example on `/agents` against https://forexplayer.com and open the `runUrl` it returns
 - [ ] Follow [MONETIZATION.md](MONETIZATION.md)
 
 **Search audit at launch.** Lighthouse on the live address: home page SEO 100, accessibility 100, best practices 100, performance 93; position size calculator 100 in all four. On the local production build, SEO and agentic browsing scored 100 on the home page, a calculator, the guides hub and a guide. Seven kinds of finding from the audit were fixed before launch: 15 search titles that were too long, 9 descriptions over 160 characters, a thin contact page, a heading-level jump on the 23 pages that carry the Player, a publisher reference in the structured data that pointed at a node missing from most pages, sideways scrolling on phones, and missing security headers. Not measured, because a new site has no data yet: indexing, rankings, links from other sites, field speed data, and citations in AI answers.
@@ -79,6 +81,10 @@ Forex Player is a free replay simulator for currency trading practice. It plays 
 - **Assumptions made:** English with British spelling, for a general international audience; no broker links; all revenue streams built and off. Forex 101 sits at the top level (`/forex-101`) with its own link in the navigation, which on a phone is now two rows of three links.
 - **Forex 101 has a section on real money.** "If you ever consider trading with money" repeats what the SEC, the CFTC and the FCA tell people to check first, and says the site does not suggest it. Read that section in particular before promoting the page.
 - **Left out of Forex 101 because it could not be confirmed at a source:** the days and hours of the trading week (the page says only that the market runs 24 hours a day, quoting the Bank of England and the New York Fed) and anything about minimum deposits. Lot names and the words long, short, base and quote currency are presented as market vocabulary.
+- **The agent API needs one secret.** `AGENT_TOKEN_SECRET` is set on Vercel for Production and Preview (sensitive, so it cannot be read back). Session tokens and run links are encrypted with it: changing it ends every session in progress and breaks every run link made before. A deployment without it fails to build, on purpose. Locally no secret is needed; the server makes a key at start-up and its tokens stop working on restart.
+- **The agent API has no rate limit of its own.** Each step replays the session from its token, which costs a few milliseconds of function time. If automated traffic grows, add a rate-limit rule in the Vercel Firewall for `/api/v1/` and `/mcp` (Project → Firewall → Configure → rate limiting, by IP). Not done at launch; there is no traffic yet to size it from.
+- **The agent examples point at forexplayer.com.** The code on `/agents` calls `https://forexplayer.com/api/v1`, which works once DNS is live. Before that, the API answers on https://forexplayer-com.vercel.app/api/v1. Run links use the address that served the request.
+- **Over MCP, the model copies the token.** A new token is under 100 characters and each trade adds about 20, so a long session with many trades gives the model a long string to copy each call. The page says so and recommends the HTTP API for long sessions. If MCP use grows, short session IDs would need a store such as Redis.
 - **Deployment-specific Vercel addresses ask for a Vercel login** (the project's default protection). The production address above and the custom domain are public.
 - **A credential on this machine.** `vercel link` wrote `.env.local` with a Vercel token in the project folder. It is ignored by git. Do not commit it.
 - **The repository is public and has no licence file,** so the code is visible but not licensed for reuse. Add a licence if you want one. The two font files in `src/assets/fonts/` are under the SIL Open Font Licence, included next to them.
@@ -123,4 +129,6 @@ Every scenario and every page with outside facts follows the same rule as the la
 - **A consent banner,** needed before display ads run for visitors in the EU, UK or Switzerland.
 - **Intraday data.** Candlesticks and intraday stops need a licensed price feed, which costs money and changes what the site is.
 - **Saved sessions across devices and leaderboards.** These need accounts and a database.
+- **A leaderboard for agents.** Phase 3 of the agent plan: a fixed set of blind sessions every agent plays, with results stored and ranked. Needs a store (Redis or a database) and a way to stop the same agent from retrying until it wins.
+- **List the MCP server in MCP directories,** once the domain is live, so that developers looking for trading test servers find it.
 - **An AI review of a finished session.** A model-written commentary on the trades, billed per use; left out of a zero-cost launch.

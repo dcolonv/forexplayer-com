@@ -109,7 +109,11 @@ export default function Home() {
             <Link href="/forex-101" className="font-semibold text-amber-ink underline underline-offset-4 hover:text-ink">
               Start with Forex 101
             </Link>
-            , the basics from zero in {forex101.chapters.length} short chapters.
+            , the basics from zero in {forex101.chapters.length} short chapters. Building a trading agent?{" "}
+            <Link href="/agents" className="font-semibold text-amber-ink underline underline-offset-4 hover:text-ink">
+              Test it on the same replays
+            </Link>
+            .
           </p>
         </header>
 

@@ -50,6 +50,15 @@ export default function PrivacyPage() {
         <Ext href="https://vercel.com/legal/privacy-policy">Vercel&rsquo;s privacy policy</Ext> describes this.
       </p>
 
+      <h2 id="agent-api">The agent API</h2>
+      <p>
+        Programs that use the <Link href="/agents">agent API or the MCP server</Link> send the site their trading
+        decisions, such as &ldquo;buy&rdquo; or &ldquo;hold&rdquo;, and receive a session token. The token holds the
+        session&rsquo;s settings and the actions taken so far, encrypted. The server reads it to work out the next
+        response and keeps no copy. A run link contains the same token, so anyone who has a run link can open that run.
+        No field in these requests asks for anything personal.
+      </p>
+
       <h2 id="ads">Advertising</h2>
       <p>
         {adsOn

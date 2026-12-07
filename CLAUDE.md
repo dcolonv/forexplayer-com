@@ -22,6 +22,7 @@ A free forex replay simulator on the ECB's daily euro reference rates, with pair
 - `src/components/player/`: the Player (reducer in `state.ts`, chart in `RateChart.tsx`).
 - `src/content/guides/*.tsx` and `src/content/guides/index.ts`: the guides and their registry. `src/data/scenarios.tsx`: the scenarios. `src/data/pairs.ts`: the pairs.
 - `src/content/forex-101.tsx`: the beginner's course at `/forex-101` (chapters, glossary, questions, sources); the page is `src/app/forex-101/page.tsx` and its exercise is `src/components/forex101/QuoteLab.tsx`.
+- `src/lib/agent/`: the agent API. `token.ts` packs and encrypts a session; `run.ts` replays it through the engine and builds responses; `api.ts` holds the request schemas shared by `src/app/api/v1/` and the MCP server `src/app/mcp/route.ts`. Docs page `src/app/agents/page.tsx` (its examples come from `examples.server.ts` at build time), run page `src/app/agents/run/page.tsx`. Spec section 3c.
 - `src/data/pages.ts`: every indexable page; the sitemap and `llms.txt` are generated from it.
 - `src/data/affiliates.ts`: the registry of commercial links. `src/data/crawlers.ts`: crawler names for `robots.ts`.
 
@@ -42,6 +43,8 @@ A free forex replay simulator on the ECB's daily euro reference rates, with pair
 **Commercial links** go through `<AffiliateLink id>` and the registry, with `<Disclosure />` above the first one on the page. Ads go through `<AdSlot name>`. Nothing commercial is hard-coded in a page, and everything stays off until its value is set in `site.config.ts`.
 
 **Navigation.** `site.nav` has six links. On a phone they are laid out as two rows of three (`SiteHeader.tsx`), so a seventh link needs that layout reworked and checked at 320 px.
+
+**Agent API.** It must stay stateless and use the engine's own functions, so its results always match the Player. A change to the token format needs a new `FORMAT` number in `token.ts`; a change that breaks clients needs a new `/api/v2`. Never print or commit `AGENT_TOKEN_SECRET`.
 
 **Unknown addresses** must answer 404. `next.config.ts` rewrites unknown slugs under `/guides`, `/scenarios` and `/pairs` to `/not-found-page`; keep that when adding a dynamic route.
 

@@ -65,6 +65,15 @@ export default function TermsPage() {
         remains subject to the ECB&rsquo;s own terms of reuse.
       </p>
 
+      <h2 id="agent-api">The agent API</h2>
+      <p>
+        The <Link href="/agents">agent API and MCP server</Link> are free to use for testing and research, including
+        from commercial software. Run sessions at a reasonable pace: traffic that slows the site down for others may be
+        limited or blocked without notice. The API is provided as it is, with no promise that it will stay available or
+        unchanged, although changes that break clients will come under a new version of its address. Results from it are
+        simulated in the same way as the Player&rsquo;s, and the paragraphs above apply to them in full.
+      </p>
+
       <h2 id="links">Links and products</h2>
       <p>
         The site links to other websites and to a few products. It does not control them and is not responsible for

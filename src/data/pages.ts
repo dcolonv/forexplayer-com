@@ -34,6 +34,14 @@ export const pages: PageEntry[] = [
     section: "Tool",
   },
   {
+    path: "/agents",
+    title: "Test a forex trading agent",
+    summary:
+      "A free HTTP API and MCP server that let an AI agent trade the Player's replays one day at a time, under the same rules, with blind mode and a full report.",
+    updated: SITE_UPDATED,
+    section: "Tool",
+  },
+  {
     path: "/scenarios",
     title: "Forex scenarios to replay",
     summary: "The list of historic episodes that can be replayed day by day.",

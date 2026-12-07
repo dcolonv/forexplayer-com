@@ -12,11 +12,12 @@ Site: https://forexplayer.com
 - **Calculators.** Position size, pip value, margin and risk-reward, each with its formula and worked examples.
 - **Guides.** Eleven guides on practising, risk and the market, with sources.
 - **Forex 101.** A beginner's course in twelve chapters, from what an exchange rate is to a first replay, with a glossary.
+- **Agent API and MCP server.** A free JSON API at `/api/v1` and an MCP server at `/mcp` that let an AI agent trade the same replays one day at a time, with blind mode and a shareable report. Documentation at `/agents`. Stateless: the session travels in an encrypted token.
 - **Trust pages.** How the Player works, about, editorial policy, disclosure, privacy, terms, contact.
 
 ## Stack
 
-Next.js 16 (App Router, Cache Components), React 19, TypeScript, Tailwind CSS 4, Vitest. Every page is prerendered; the Player and the calculators run in the browser. Hosted on Vercel.
+Next.js 16 (App Router, Cache Components), React 19, TypeScript, Tailwind CSS 4, Vitest. Every page is prerendered; the Player and the calculators run in the browser. The agent API and MCP server (`mcp-handler`, `zod`) are route handlers. Hosted on Vercel.
 
 ## Commands
 
@@ -37,10 +38,14 @@ pnpm data:update    # download the ECB file again and regenerate every pair
 | `src/lib/engine.ts`, `src/lib/calc.ts` | The simulation rules and the calculators' arithmetic, with tests |
 | `src/components/player/` | The Player |
 | `src/content/guides/` | The guides and their registry |
+| `src/lib/agent/` | The agent API: the encrypted token, sessions replayed through the engine, the shared schemas |
+| `src/app/api/v1/`, `src/app/mcp/` | The API's route handlers and the MCP server |
 | `src/content/forex-101.tsx` | The Forex 101 course: chapters, glossary, questions and sources |
 | `src/data/` | Pairs, scenarios, the page list, affiliate and crawler registries |
 | `scripts/build-data.mjs` | Turns the ECB's file into the per-pair files in `public/data/rates/` |
 | `docs/` | The idea, the spec, the plan, research notes, and the monetization and launch notes |
+
+The agent API needs `AGENT_TOKEN_SECRET` (32 characters or more) on Vercel; locally it runs without one.
 
 `CLAUDE.md` has the conventions for working on the project, including the rule that no rate or result is typed into prose by hand.
 

@@ -114,3 +114,14 @@ Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a com
 - [x] Navigation reworked for six links and measured from 320 px to 1024 px
 - [x] `lint`, tests, `build`; `site_check.py` on the production build; Lighthouse on the page; checked in a browser at desktop and phone sizes
 
+### Agent API and MCP server (2026-12-07)
+Phases 1 and 2 of the plan for testing AI agents; a leaderboard is left for later.
+- [x] Encrypted, stateless session token (`src/lib/agent/token.ts`)
+- [x] Sessions replayed through the Player's engine, with blind mode and reports (`src/lib/agent/run.ts`), tested against the Swiss franc example
+- [x] `GET /api/v1`, `POST /api/v1/sessions`, `POST /api/v1/sessions/step`, with CORS
+- [x] MCP server at `/mcp` with `get_markets`, `start_session`, `step_session`
+- [x] Run page `/agents/run`, sharing the equity curve with the Player's report
+- [x] Documentation page `/agents`, examples computed at build time; linked from the footer, home page and `llms.txt`; privacy and terms updated
+- [x] `AGENT_TOKEN_SECRET` set on Vercel for Production and Preview
+- [x] Verified locally (API, MCP, run pages, docs page at desktop and phone) and on the live site
+

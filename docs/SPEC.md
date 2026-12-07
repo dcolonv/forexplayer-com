@@ -29,13 +29,16 @@ The idea and the reasons for it are in [IDEA.md](IDEA.md). This document says ex
 | `/guides` | Guides | Hub grouped by topic | static |
 | `/guides/[slug]` | Guide (11) | One question each | static |
 | `/forex-101` | Forex 101 (added after launch) | A beginner's course in twelve chapters, with an exercise for reading a quote, a glossary, questions, and the Player loaded on EUR/USD | static shell + client tool |
+| `/agents` | Test a forex trading agent (added after launch) | Documentation of the agent API and MCP server, with examples computed by the API code at build time | static |
+| `/agents/run?t=` | Agent run report | One finished agent session, read from the token in the address; `noindex`, not in the sitemap | static shell + streamed |
+| `/api/v1` `/api/v1/sessions` `/api/v1/sessions/step` `/mcp` | Agent API and MCP server | See section 3c | route handlers |
 | `/methodology` | How the Player works | The data, how pairs are calculated, every simulation rule, the limits | static |
 | `/about` `/editorial-policy` `/disclosure` `/privacy` `/terms` `/contact` | Trust pages | | static |
 | `/advertise` | Sponsorship | Audience, placements, contact | static |
 | `/sitemap.xml` `/robots.txt` `/feed.xml` `/llms.txt` `/ads.txt` | Machine-readable | `ads.txt` answers 404 until an ad ID is set | generated |
 
 **Navigation:** Player · Scenarios · Pairs · Calculators · Guides
-**Footer:** Practise (Player, Scenarios, Pairs) · Calculators (4) · Learn (Guides, How the Player works) · Site (About, Editorial policy, Disclosure, Privacy, Terms, Contact, Advertise, llms.txt). Below the groups, on every page: the data attribution ("Exchange rates: ECB euro foreign exchange reference rates. Cross rates calculated by Forex Player.") and the risk statement ("Forex Player is a simulator for education. Nothing here is investment advice. Trading leveraged currency products carries a high risk of losing money.").
+**Footer:** Practise (Player, Scenarios, Pairs, Test an AI agent) · Calculators (4) · Learn (Guides, How the Player works) · Site (About, Editorial policy, Disclosure, Privacy, Terms, Contact, Advertise, llms.txt). Below the groups, on every page: the data attribution ("Exchange rates: ECB euro foreign exchange reference rates. Cross rates calculated by Forex Player.") and the risk statement ("Forex Player is a simulator for education. Nothing here is investment advice. Trading leveraged currency products carries a high risk of losing money.").
 
 ## 3. The core feature: the Player
 
@@ -123,6 +126,24 @@ Each is a client form on a static page with the default example already worked o
 
 Validation: every number must be finite and greater than zero; risk at most 100%; messages name the field in plain words.
 
+## 3c. The agent API and MCP server (added after launch)
+
+For developers who want to test an AI trading agent on the Player's replays. The agent receives the rates up to the current day, sends a decision, and the server applies it with the same engine functions the Player uses (`src/lib/engine.ts`), so every rule in section 3 holds unchanged.
+
+**Stateless.** Nothing is stored. The whole session travels in a token: the setup (pair, start index, length, leverage, spread in tenths of a pip, blind flag, history, scenario) and every action taken (day, buy/sell/close/end, risk in hundredths of a percent, stop in hundredths of a pip, target in hundredths of R), packed into bytes, compressed with raw deflate and encrypted with AES-256-GCM under a key derived from `AGENT_TOKEN_SECRET`. Each request decrypts the token, replays the actions through the engine, applies the new action, moves forward and returns a new token. Encryption keeps a blind session's pair and dates from the agent, and the authentication tag rejects edited tokens. Values are rounded to the token's precision before they are applied, so a replay always matches. Code: `src/lib/agent/token.ts`, `run.ts`, `api.ts`; tests in `run.test.ts`.
+
+**Endpoints.** `GET /api/v1` describes the API (pairs, scenarios, rules, limits, data dates). `POST /api/v1/sessions` starts a session: `pair` (or "random"), `scenario`, `start` (date or "random", default random), `days` (20 to 1000, default 250), `blind`, `seed`, `leverage`, `spreadPips`, `history` (0 to 1000, default 180). `POST /api/v1/sessions/step` takes `token`, `action` (`hold`, `buy`/`sell` with `riskPct`, `stopPips` or `stopPct`, `targetR`; `close`; `end`) and `days` (0 to 1000, default 1). Responses carry `token`, `session`, `observation` (day, date, price, newly revealed rates, account, position), `events`, `done`, `report` and `runUrl` when done. Errors are `{error: {code, message, docs}}` with status 400, 409, 413 or 422. CORS is open.
+
+**MCP.** `/mcp`, Streamable HTTP, stateless, built with `mcp-handler`. Tools `get_markets`, `start_session`, `step_session` take the same schemas (`zod`, shared in `api.ts`) and return the same JSON.
+
+**Blind mode.** Hides the pair, dates, scenario, pip size and spread; prices become an index (rate ÷ rate on day 0 × 100); stops must be given as `stopPct`. A random pair and start are drawn, repeatable with `seed`. The report at the end reveals everything.
+
+**Limits.** 300 positions per session (keeps tokens short); 32 KB request bodies. A new token is under 100 characters and each trade adds roughly 20.
+
+**Run page.** `runUrl` is `/agents/run?t=<token>` on the origin that served the request. The page replays the token and shows the setup, statistics, chart with markers, equity curve and trades. A link that cannot be read, or a session not yet ended, gets a notice instead.
+
+**Key.** On Vercel the build and every function require `AGENT_TOKEN_SECRET` (set for Production and Preview). Locally, without it, the server makes a random key at start-up, shared across bundles through `globalThis`; tokens then stop working on restart. Changing the secret invalidates every token and run link.
+
 ## 4. Data
 
 | Data | Where it comes from | Stored as | Refreshed |
@@ -198,16 +219,16 @@ A scenario or guide is dropped from the launch if its facts cannot be verified a
 ## 8. Technical
 
 - **Stack:** Next.js (App Router, TypeScript, Tailwind) on Vercel, as scaffolded by `create-next-app`. Version-specific rules come from `node_modules/next/dist/docs/`.
-- **Dependencies beyond the scaffold:** `@vercel/analytics` (visits), `vitest` (tests). Guides are typed TSX modules, so no Markdown toolchain is needed. The chart is hand-written SVG.
+- **Dependencies beyond the scaffold:** `@vercel/analytics` (visits), `vitest` (tests); for the agent API, `mcp-handler`, `@modelcontextprotocol/server` and `zod`. Guides are typed TSX modules, so no Markdown toolchain is needed. The chart is hand-written SVG.
 - **Rendering and caching:** every page is static. The Player and calculators run in the browser. The Player fetches one static JSON file per pair (about 80 KB before compression). No server work per visit.
 - **Tests:** rate generation (cross rates, rounding, `q2u`), the simulation engine against the four worked examples and the edge cases, the calculators against their worked examples, statistics for pair pages, date snapping.
-- **No database, no login, no paid services, no secrets needed to build.**
+- **No database, no login, no paid services.** One secret since the agent API: `AGENT_TOKEN_SECRET` on Vercel (section 3c).
 
 ## 9. Out of scope for launch
 
 - Intraday data and candlesticks: needs a licensed price feed.
 - Weekly candles built from daily rates: a possible later view; the line is the honest picture of one rate a day.
-- Accounts, saved sessions across devices, leaderboards: need a database.
+- Accounts, saved sessions across devices, leaderboards (including one for agents): need a database.
 - More than one open position, pending orders, trailing stops, financing charges: each adds rules a beginner has to learn before the first trade.
 - Account currencies other than USD in the Player (the calculators support eight).
 - An AI review of a session: billed per use; the owner has not asked for it.
