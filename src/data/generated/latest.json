@@ -1,0 +1,18 @@
+{
+  "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+  "firstDate": "1999-01-04",
+  "date": "2026-12-04",
+  "days": 7151,
+  "perEuro": {
+    "EUR": 1,
+    "USD": 1.0801,
+    "JPY": 173.95,
+    "GBP": 0.83413,
+    "CHF": 0.9223,
+    "AUD": 1.6444,
+    "CAD": 1.5412,
+    "NZD": 2.0117,
+    "ZAR": 18.889,
+    "MXN": 21.3902
+  }
+}

@@ -1,0 +1,16 @@
+[
+  { "id": "EURUSD", "base": "EUR", "quote": "USD", "source": "ecb", "group": "major", "spread": 1, "decimals": 4 },
+  { "id": "USDJPY", "base": "USD", "quote": "JPY", "source": "calculated", "group": "major", "spread": 1, "decimals": 2 },
+  { "id": "GBPUSD", "base": "GBP", "quote": "USD", "source": "calculated", "group": "major", "spread": 1, "decimals": 4 },
+  { "id": "USDCHF", "base": "USD", "quote": "CHF", "source": "calculated", "group": "major", "spread": 1, "decimals": 4 },
+  { "id": "AUDUSD", "base": "AUD", "quote": "USD", "source": "calculated", "group": "major", "spread": 1, "decimals": 4 },
+  { "id": "USDCAD", "base": "USD", "quote": "CAD", "source": "calculated", "group": "major", "spread": 1, "decimals": 4 },
+  { "id": "NZDUSD", "base": "NZD", "quote": "USD", "source": "calculated", "group": "major", "spread": 1, "decimals": 4 },
+  { "id": "EURGBP", "base": "EUR", "quote": "GBP", "source": "ecb", "group": "cross", "spread": 2, "decimals": 5 },
+  { "id": "EURJPY", "base": "EUR", "quote": "JPY", "source": "ecb", "group": "cross", "spread": 2, "decimals": 2 },
+  { "id": "EURCHF", "base": "EUR", "quote": "CHF", "source": "ecb", "group": "cross", "spread": 2, "decimals": 4 },
+  { "id": "GBPJPY", "base": "GBP", "quote": "JPY", "source": "calculated", "group": "cross", "spread": 2, "decimals": 2 },
+  { "id": "AUDJPY", "base": "AUD", "quote": "JPY", "source": "calculated", "group": "cross", "spread": 2, "decimals": 2 },
+  { "id": "USDZAR", "base": "USD", "quote": "ZAR", "source": "calculated", "group": "exotic", "spread": 100, "decimals": 4 },
+  { "id": "USDMXN", "base": "USD", "quote": "MXN", "source": "calculated", "group": "exotic", "spread": 100, "decimals": 4 }
+]
