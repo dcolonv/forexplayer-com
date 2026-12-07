@@ -1,6 +1,7 @@
 // Every indexable page, in one list. The sitemap and llms.txt are both generated from it,
 // so neither can drift from the other or from the content registries.
 
+import { forex101 } from "@/content/forex-101";
 import { guidePath, guides } from "@/content/guides";
 import { calculators } from "@/data/calculators";
 import { pairLongName, pairs } from "@/data/pairs";
@@ -69,6 +70,13 @@ export const pages: PageEntry[] = [
     title: "Forex guides",
     summary: "All guides, grouped into practising, risk and position size, and the market.",
     updated: SITE_UPDATED,
+    section: "Guides",
+  },
+  {
+    path: forex101.path,
+    title: forex101.title,
+    summary: forex101.summary,
+    updated: dataset.lastDate > forex101.updated ? dataset.lastDate : forex101.updated,
     section: "Guides",
   },
   ...guides.map((g): PageEntry => ({ path: guidePath(g), title: g.title, summary: g.summary, updated: g.updated, section: "Guides" })),

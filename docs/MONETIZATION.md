@@ -37,7 +37,7 @@ To add or change a product, edit `src/data/affiliates.ts`. Every commercial link
 
 ## 2. Display ads (do when the site has steady traffic)
 
-- Ad slots exist at: `below-report` under the Player on the home, pair and scenario pages; `guide-mid` after the first section of a guide; `guide-end` at the end of a guide; `page-end` at the end of the home page, calculators and hubs. Nothing sits above a tool. They render nothing until an ID is set, and reserve their space when on.
+- Ad slots exist at: `below-report` under the Player on the home, pair and scenario pages; `guide-mid` after the first section of a guide (after chapter 4 on Forex 101); `guide-end` at the end of a guide and of Forex 101; `page-end` at the end of the home page, calculators and hubs. Nothing sits above a tool. They render nothing until an ID is set, and reserve their space when on.
 - Apply to Google AdSense once there is consistent traffic and the content has been live a few weeks. Reviewers look for original content and the About, Contact and Privacy pages, which are in place.
 - Set `monetization.adsenseClient` to your publisher ID (`ca-pub-…`). `/ads.txt` starts serving the correct line automatically; until then it answers 404 on purpose.
 - Put each ad unit's ID in `monetization.adSlots`. A position with no ID renders nothing.

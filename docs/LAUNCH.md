@@ -31,9 +31,10 @@ Forex Player is a free replay simulator for currency trading practice. It plays 
 | Pair histories | 14, hub at `/pairs` |
 | Calculators | 4 (position size, pip value, margin, risk-reward), hub at `/calculators` |
 | Guides | 11, hub at `/guides` |
+| Forex 101 | `/forex-101`: a beginner's course in twelve chapters with a quote exercise, a glossary and the Player. Added on 2026-12-07, after launch |
 | Trust pages | About, How the Player works, Editorial policy, Contact, Privacy, Terms, Disclosure, Advertise |
 
-50 pages in the sitemap.
+51 pages in the sitemap.
 
 ## 3. Changing the site
 
@@ -69,13 +70,15 @@ Forex Player is a free replay simulator for currency trading practice. It plays 
 - **The domain has lapsed.** See "Check first" above. Everything else is done.
 - **The mailbox does not exist.** `hello@forexplayer.com` is printed on the contact, about, editorial policy, privacy, terms, disclosure and advertise pages. Create it or change `contactEmail`.
 - **No publisher is named.** `publisherName` is empty, so the site calls itself an independent publication. Fill it in if you want a name on the About page.
-- **Read the content before promoting it.** The guides and scenario accounts were researched and written with AI assistance and say so. Figures about rates are computed from the data, and event facts, regulatory rules and statistics are quoted from the sources linked on each page, as read on 2026-12-07 (notes in `docs/RESEARCH.md`). Start with `/guides/how-many-forex-traders-lose-money`, `/guides/leverage-and-margin`, `/guides/who-trades-forex` and the eight scenarios, which carry the most outside facts. The Privacy, Terms and Disclosure pages are starting points, not legal advice.
+- **Read the content before promoting it.** The guides and scenario accounts were researched and written with AI assistance and say so. Figures about rates are computed from the data, and event facts, regulatory rules and statistics are quoted from the sources linked on each page, as read on 2026-12-07 (notes in `docs/RESEARCH.md`). Start with `/forex-101`, `/guides/how-many-forex-traders-lose-money`, `/guides/leverage-and-margin`, `/guides/who-trades-forex` and the eight scenarios, which carry the most outside facts. The Privacy, Terms and Disclosure pages are starting points, not legal advice.
 - **Vendor facts go stale.** The comparison guide quotes what FX Replay, Forex Tester, TradingView, LuxAlgo, TradesViz and MetaTrader said about their free tiers on 2026-12-07 and shows that date. Recheck it every few months. No product was used or tested, and the guide says so.
 - **Left out because it could not be confirmed at a source:** the data granularity of FX Replay and Forex Tester Online, whether TradingView's Basic plan is free, the origin of the 1% rule, how brokers round position sizes, and the "pipette". The BIS shares in `/guides/who-trades-forex` are from the preliminary release of September 2025; the guide says so and links the final results.
-- **One source link refuses automated checks.** The SEC filing linked from the 2008 scenario answers 403 to scripts and opens normally in a browser. The other 57 outbound links answered.
+- **Two source links refuse automated checks.** The SEC filing linked from the 2008 scenario and the SEC investor bulletin linked from Forex 101 (on investor.gov) answer 403 to scripts and open normally in a browser. The other 64 outbound links answered.
 - **The rates end on 4 December 2026.** Nothing refreshes them automatically. Run `pnpm data:update`, commit and push about once a month.
 - **What the Player cannot do** is stated on `/methodology`: one rate a day, no intraday prices, an assumed spread, no financing costs, one position at a time, a US dollar account.
-- **Assumptions made:** English with British spelling, for a general international audience; no broker links; all revenue streams built and off.
+- **Assumptions made:** English with British spelling, for a general international audience; no broker links; all revenue streams built and off. Forex 101 sits at the top level (`/forex-101`) with its own link in the navigation, which on a phone is now two rows of three links.
+- **Forex 101 has a section on real money.** "If you ever consider trading with money" repeats what the SEC, the CFTC and the FCA tell people to check first, and says the site does not suggest it. Read that section in particular before promoting the page.
+- **Left out of Forex 101 because it could not be confirmed at a source:** the days and hours of the trading week (the page says only that the market runs 24 hours a day, quoting the Bank of England and the New York Fed) and anything about minimum deposits. Lot names and the words long, short, base and quote currency are presented as market vocabulary.
 - **Deployment-specific Vercel addresses ask for a Vercel login** (the project's default protection). The production address above and the custom domain are public.
 - **A credential on this machine.** `vercel link` wrote `.env.local` with a Vercel token in the project folder. It is ignored by git. Do not commit it.
 - **The repository is public and has no licence file,** so the code is visible but not licensed for reuse. Add a licence if you want one. The two font files in `src/assets/fonts/` are under the SIL Open Font Licence, included next to them.
@@ -88,9 +91,9 @@ The next pages worth writing, in order of expected value. Demand was judged from
 
 | # | Title | The question it answers | Why now |
 |---|---|---|---|
-| 1 | Forex lot sizes: standard, mini and micro | What is a lot and how many units is it? | Every calculator and the Player's ticket use lots; there is no page that owns the term |
-| 2 | What the spread is and what it costs per trade | How much do I pay to open and close? | The Player has a spread setting that nothing explains at length; the arithmetic can be computed with `calc.ts` |
-| 3 | How to read a currency quote: base, quote, bid and ask | What does EUR/USD 1.0850 mean? | The most basic question behind the pair pages; links to all 14 |
+| 1 | Forex lot sizes: standard, mini and micro | What is a lot and how many units is it? | Every calculator and the Player's ticket use lots; Forex 101 chapter 5 covers it in a paragraph and a table, and no page owns the term |
+| 2 | What the spread is and what it costs per trade | How much do I pay to open and close? | The Player has a spread setting that only Forex 101 chapter 6 explains, briefly; the arithmetic can be computed with `calc.ts` |
+| 3 | How to read a currency quote: base, quote, bid and ask | What does EUR/USD 1.0850 mean? | The most basic question behind the pair pages; Forex 101 chapters 3 and 4 answer it in short, and a page of its own can link to all 14 pairs |
 | 4 | Average daily move of each currency pair | How much does a pair move in a day? | Computed from the data for all 14 pairs and any period; nobody else has it from a public source with the method shown |
 | 5 | The best and worst years of each pair | How far can a pair move in a year? | The year-by-year tables exist on each pair page; one page comparing them is linkable |
 | 6 | Scenario: the Mexican peso after the 2016 US election | What happened to USD/MXN in November 2016? | USD/MXN is in the data and has no scenario; needs Banco de México sources |

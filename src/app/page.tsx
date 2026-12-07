@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { PlayerSection } from "@/components/player/PlayerSection";
 import { CardLink, Container, Faq, SectionTitle, type FaqItem } from "@/components/ui";
+import { forex101 } from "@/content/forex-101";
 import { guidePath, guides } from "@/content/guides";
 import { calculators } from "@/data/calculators";
 import { defaultPair, pairs } from "@/data/pairs";
@@ -102,6 +103,13 @@ export default function Home() {
             Replay {fmtNumber(dataset.days)} days of real exchange rates, from {fmtDate(dataset.firstDate)} to{" "}
             {fmtDate(dataset.lastDate)}, one day at a time. Trade on paper with positions sized by risk, then see how your
             decisions held up. No account and nothing to install.
+          </p>
+          <p className="mt-3 text-[0.98rem] text-ink/80">
+            New to currency trading?{" "}
+            <Link href="/forex-101" className="font-semibold text-amber-ink underline underline-offset-4 hover:text-ink">
+              Start with Forex 101
+            </Link>
+            , the basics from zero in {forex101.chapters.length} short chapters.
           </p>
         </header>
 

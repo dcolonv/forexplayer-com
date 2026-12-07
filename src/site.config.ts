@@ -18,6 +18,7 @@ export const site = {
 
   nav: [
     { href: "/", label: "Player" },
+    { href: "/forex-101", label: "Forex 101" },
     { href: "/scenarios", label: "Scenarios" },
     { href: "/pairs", label: "Pairs" },
     { href: "/calculators", label: "Calculators" },

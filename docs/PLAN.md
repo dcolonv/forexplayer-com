@@ -104,3 +104,13 @@ Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a com
 - [x] `docs/MONETIZATION.md`
 - [x] `docs/LAUNCH.md` with live URL, DNS records, what to do next, content roadmap
 - [x] Final commit pushed; Git-triggered deployment confirmed
+
+## After launch
+
+### Forex 101 (2026-12-07)
+- [x] Basics verified at primary sources and added to `docs/RESEARCH.md`
+- [x] `/forex-101`: twelve chapters, the quote exercise, the Player, glossary, questions, sources
+- [x] Linked from the navigation, footer, home page and guides hub; in the sitemap and `llms.txt`
+- [x] Navigation reworked for six links and measured from 320 px to 1024 px
+- [x] `lint`, tests, `build`; `site_check.py` on the production build; Lighthouse on the page; checked in a browser at desktop and phone sizes
+

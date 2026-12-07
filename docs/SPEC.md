@@ -28,6 +28,7 @@ The idea and the reasons for it are in [IDEA.md](IDEA.md). This document says ex
 | `/calculators/position-size` `/pip-value` `/margin` `/risk-reward` | Calculator (4) | One calculation each, with formula, worked examples and FAQ | static shell + client tool |
 | `/guides` | Guides | Hub grouped by topic | static |
 | `/guides/[slug]` | Guide (11) | One question each | static |
+| `/forex-101` | Forex 101 (added after launch) | A beginner's course in twelve chapters, with an exercise for reading a quote, a glossary, questions, and the Player loaded on EUR/USD | static shell + client tool |
 | `/methodology` | How the Player works | The data, how pairs are calculated, every simulation rule, the limits | static |
 | `/about` `/editorial-policy` `/disclosure` `/privacy` `/terms` `/contact` | Trust pages | | static |
 | `/advertise` | Sponsorship | Audience, placements, contact | static |
@@ -151,6 +152,10 @@ Validation: every number must be finite and greater than zero; risk at most 100%
 | 9 | Who trades forex: the players in the currency market | `/guides/who-trades-forex` | Who is on the other side, and how big is the market? | Pairs, guide 10, Player | none |
 | 10 | How many retail forex traders lose money | `/guides/how-many-forex-traders-lose-money` | What do regulators' figures say? | Guides 6 and 1, Player | none |
 | 11 | How to read a replay session report | `/guides/reading-your-session-report` | What do expectancy, R and profit factor mean? | Player, guides 7 and 8 | none |
+
+### Forex 101
+
+One page at `/forex-101`, added on 2026-12-07 at the owner's request: the whole subject from zero for someone who has never traded. Twelve chapters (what forex is, who trades, reading a pair, gaining and losing, pips and lots, costs, leverage and margin, limiting a loss, what moves rates, how an individual trades, how risky it is, how to start on paper), each ending with links to the guide or calculator that goes deeper. The content is `src/content/forex-101.tsx`; the same rules as the guides apply. It is linked from the main navigation, the footer, the home page and the guides hub. It carries no affiliate links.
 
 ### Scenarios
 

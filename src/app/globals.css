@@ -134,14 +134,17 @@ label {
   margin-top: 1.9em;
 }
 
-.prose a {
+/* `.linked` gives the same link style to lists and definitions that are not long-form text. */
+.prose a,
+.linked a {
   color: var(--color-amber-ink);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
-.prose a:hover {
+.prose a:hover,
+.linked a:hover {
   color: var(--color-ink);
   text-decoration-thickness: 2px;
 }

@@ -84,3 +84,39 @@ Not verified: the clock time of the SNB announcement, the time the referendum re
 - BIS Bulletin 90: "The market turbulence and carry trade unwind of August 2024". https://www.bis.org/publ/bisbull90.htm
 - BBC referendum results page also carries the vote counts (Leave 17,410,742, Remain 16,141,241) and turnout 72.2%.
 - From the dataset: EUR/USD was last below 1.0000 before 2022 on 2002-12-05; in 2022 it was below 1.0000 on 47 published days, from 2022-08-23 to 2022-11-10.
+
+## Basics, for /forex-101 (read on 2026-12-07)
+
+- **SEC investor bulletin, 20 July 2011**, "Foreign Currency Exchange (Forex) Trading For Individual Investors". https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/foreign
+  - "A foreign currency exchange rate is a price that represents how much it costs to buy the currency of one country using the currency of another country."
+  - "Currencies are identified by three-letter abbreviations." "Forex transactions are quoted in pairs of currencies (e.g., GBP/USD) because you are purchasing one currency with another currency."
+  - "When the value of one currency rises relative to another, traders will earn profits if they purchased the appreciating currency, or suffer losses if they sold the appreciating currency."
+  - Quoting is not uniform: a rising yen quote in dollars-per-yen terms and a rising USD/JPY mean opposite things; "there are no required uniform quoting conventions in the forex market".
+  - "the "ask" is a price that represents how much you will need to spend in order to purchase a currency, and the "bid" is a price that represents the (lower) amount that you will receive if you sell the currency. The difference between the bid and ask prices is known as the "bid-ask spread," and it represents an inherent cost of trading".
+  - "Some dealers charge a per-trade commission, while others charge a mark-up by widening the spread between the bid and ask prices that they quote to investors. When a dealer advertises a transaction as "commission-free," you should not assume that the transaction will be executed without cost to you."
+  - "Leverage entails using a relatively small amount of capital to buy currency worth many times the value of that capital." "With leverage, even a small move against your position could wipe out your entire investment. You may also be liable for additional losses beyond your initial deposit, depending on your agreement with the dealer."
+  - Three ways to trade: a CFTC-regulated exchange (currency futures), an SEC-regulated exchange (currency options), or the off-exchange market, where "an individual investor trades directly with a counterparty, such as a forex broker or dealer; there is no exchange or central clearinghouse."
+  - "Unlike the regulated futures and options exchanges, there is no central marketplace in the retail off-exchange forex market." Dealers known as "market makers" "take the opposite side of any transaction".
+  - "Banks, insurance companies, and other financial institutions, as well as large corporations use the forex markets to manage the risks associated with fluctuations in currency rates."
+  - "The only funds that you should put at risk when speculating in foreign currency are those funds that you can afford to lose entirely".
+  - Automated systems: "The use of any such system requires specialized knowledge and comes with its own risks, including a misunderstanding of the system parameters, incorrect data that can lead to unintended trades, and the ability to trade at speeds greater than what can be monitored manually and checked."
+  - "Beware of get-rich-quick investment schemes that promise significant returns with minimal risk through forex trading."
+- **CFTC customer advisory**, "Eight Things You Should Know Before Trading Forex". https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CustomerAdvisory_MustKnowForex.html
+  - "You are trading against the dealer." "When you buy, your dealer is the seller; when you sell, your dealer is the buyer."
+  - "Most OTC forex customers lose money when all credits, financing charges, fees, and other expenses are factored in."
+  - "The dealer controls the trading platform."
+  - "a 2 percent margin requirement means you could open a $100,000 position with only $2,000 in your account."
+  - "Registration alone may not protect you from fraud, but most frauds are conducted by unregistered dealers and individuals."
+  - Warning signs listed: being approached on social media or dating apps, "Promising outsized and often guaranteed returns in a short amount of time", leverage "higher than legally allowed in the United States", "Accepting only bitcoin, ethereum, or other digital assets as payment".
+  - "You should never have to pay more money to get your money back."
+- **Checking a firm.** CFTC: "Visit the NFA BASIC database to check: Registration, Disciplinary or regulatory history, Financial information" (https://www.cftc.gov/check; the database is at https://www.nfa.futures.org/basicnet/). FCA Firm Checker: "In the UK, almost all financial firms must be authorised or registered by us. While it won't remove all risk, using an authorised firm with the correct permissions will greatly reduce your risk of harm." (https://www.fca.org.uk/consumers/fca-firm-checker)
+- **FCA on CFDs**: "contract for differences (CFD) products, which include spread betting and rolling spot foreign exchange (FX)"; "CFDs are high-risk products, which are not suitable for all retail consumers." https://www.fca.org.uk/firms/contract-for-differences
+- **Bank of England explainer**, "Who sets exchange rates?". https://www.bankofengland.co.uk/explainers/who-sets-exchange-rates
+  - "An exchange rate is just a price: the price of one country's currency in terms of another country's currency."
+  - "The exchange rate for the pound is decided by supply and demand".
+  - "These markets are a complex network of computers, rather than a physical market, allowing traders to buy and sell currencies 24 hours a day."
+  - "Typically, if Bank Rate goes up, so does the strength of the pound. This is because higher interest rates in the UK lead investors to demand more pounds relative to other currencies."
+- **New York Fed, Foreign Exchange Committee**: "The FX market, which operates 24 hours a day, is the largest and most liquid marketplace in the global economy." https://www.newyorkfed.org/fxc/about
+- Not used because they refused automated requests (403): the Reserve Bank of Australia's explainers and ASIC's Moneysmart page on CFDs. Not verified at a source read directly: the days and hours of the trading week, lot names, and the terms "long", "short", "base currency" and "quote currency"; the page presents them as market vocabulary.
+- CFTC advisory, footnote: "Registered OTC forex dealers must provide the percentage of profitable and not-profitable accounts upon request to any customer or prospective customer." Also: "Your ability to close or offset positions is limited to your dealer." CFTC check page: "Verify the registration status and disciplinary history of the person or firm selling a product or strategy before researching the risks or potential returns of the trade itself."
+- SEC bulletin: "check with several different firms and compare their charges as well as their services"; "consult a financial adviser knowledgeable in forex trading, and investigate any firms offering to trade forex for you before making any investment decisions"; margin is deposited "in order to purchase or sell an off-exchange forex contract".

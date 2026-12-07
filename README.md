@@ -11,6 +11,7 @@ Site: https://forexplayer.com
 - **Pair histories.** One page per pair: largest daily moves, a year-by-year table and the Player.
 - **Calculators.** Position size, pip value, margin and risk-reward, each with its formula and worked examples.
 - **Guides.** Eleven guides on practising, risk and the market, with sources.
+- **Forex 101.** A beginner's course in twelve chapters, from what an exchange rate is to a first replay, with a glossary.
 - **Trust pages.** How the Player works, about, editorial policy, disclosure, privacy, terms, contact.
 
 ## Stack
@@ -36,6 +37,7 @@ pnpm data:update    # download the ECB file again and regenerate every pair
 | `src/lib/engine.ts`, `src/lib/calc.ts` | The simulation rules and the calculators' arithmetic, with tests |
 | `src/components/player/` | The Player |
 | `src/content/guides/` | The guides and their registry |
+| `src/content/forex-101.tsx` | The Forex 101 course: chapters, glossary, questions and sources |
 | `src/data/` | Pairs, scenarios, the page list, affiliate and crawler registries |
 | `scripts/build-data.mjs` | Turns the ECB's file into the per-pair files in `public/data/rates/` |
 | `docs/` | The idea, the spec, the plan, research notes, and the monetization and launch notes |

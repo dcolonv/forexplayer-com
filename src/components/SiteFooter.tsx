@@ -19,6 +19,7 @@ const groups: { title: string; links: { href: string; label: string }[] }[] = [
   {
     title: "Learn",
     links: [
+      { href: "/forex-101", label: "Forex 101" },
       { href: "/guides", label: "Guides" },
       { href: "/methodology", label: "How the Player works" },
       { href: "/editorial-policy", label: "Editorial policy" },
