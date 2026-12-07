@@ -23,6 +23,8 @@ export const site = {
     { href: "/pairs", label: "Pairs" },
     { href: "/calculators", label: "Calculators" },
     { href: "/guides", label: "Guides" },
+    /** For developers, so set apart: a pill, on its own row on a phone. */
+    { href: "/agents", label: "Try Agents", accent: true },
   ],
 
   // ── Revenue ────────────────────────────────────────────────────────────────

@@ -42,7 +42,7 @@ A free forex replay simulator on the ECB's daily euro reference rates, with pair
 
 **Commercial links** go through `<AffiliateLink id>` and the registry, with `<Disclosure />` above the first one on the page. Ads go through `<AdSlot name>`. Nothing commercial is hard-coded in a page, and everything stays off until its value is set in `site.config.ts`.
 
-**Navigation.** `site.nav` has six links. On a phone they are laid out as two rows of three (`SiteHeader.tsx`), so a seventh link needs that layout reworked and checked at 320 px.
+**Navigation.** `site.nav` has seven links; the last, "Try Agents", has `accent: true` and shows as a pill. On a phone the other six are two rows of three and the pill has its own row; from 640 px all seven are one row; from 1024 px they sit beside the wordmark (`SiteHeader.tsx`). An eighth link needs the layout reworked and measured from 320 px to 1280 px.
 
 **Agent API.** It must stay stateless and use the engine's own functions, so its results always match the Player. A change to the token format needs a new `FORMAT` number in `token.ts`; a change that breaks clients needs a new `/api/v2`. Never print or commit `AGENT_TOKEN_SECRET`.
 

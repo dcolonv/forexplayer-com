@@ -37,7 +37,7 @@ The idea and the reasons for it are in [IDEA.md](IDEA.md). This document says ex
 | `/advertise` | Sponsorship | Audience, placements, contact | static |
 | `/sitemap.xml` `/robots.txt` `/feed.xml` `/llms.txt` `/ads.txt` | Machine-readable | `ads.txt` answers 404 until an ad ID is set | generated |
 
-**Navigation:** Player · Scenarios · Pairs · Calculators · Guides
+**Navigation:** Player · Forex 101 · Scenarios · Pairs · Calculators · Guides · Try Agents (an amber pill, linking to `/agents`)
 **Footer:** Practise (Player, Scenarios, Pairs, Test an AI agent) · Calculators (4) · Learn (Guides, How the Player works) · Site (About, Editorial policy, Disclosure, Privacy, Terms, Contact, Advertise, llms.txt). Below the groups, on every page: the data attribution ("Exchange rates: ECB euro foreign exchange reference rates. Cross rates calculated by Forex Player.") and the risk statement ("Forex Player is a simulator for education. Nothing here is investment advice. Trading leveraged currency products carries a high risk of losing money.").
 
 ## 3. The core feature: the Player
