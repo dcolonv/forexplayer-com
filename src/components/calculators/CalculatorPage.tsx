@@ -78,7 +78,7 @@ export function CalculatorPage({ slug, heading, description, lead, children, wor
             A calculator shows arithmetic, not what to trade. Most retail accounts that trade leveraged currency products
             lose money:{" "}
             <Link href="/guides/how-many-forex-traders-lose-money" className="underline">
-              the regulators&apos; figures
+              the regulators&rsquo; figures
             </Link>
             .
           </p>

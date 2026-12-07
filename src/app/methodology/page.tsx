@@ -18,9 +18,9 @@ const ECB_TERMS = "https://www.ecb.europa.eu/services/disclaimer/html/index.en.h
 const ESMA = "https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors";
 
 export const metadata = pageMetadata({
-  title: "How the Player works: the data, the rules and the limits",
+  title: "How the Player works: data, rules and limits",
   description:
-    "Every rule of the Forex Player simulator: where the daily rates come from, how pairs are calculated, how trades are sized, filled and closed, and what it cannot show.",
+    "Every rule of the Forex Player simulator: where the daily rates come from, how trades are sized, filled and closed, and what a daily simulator cannot show.",
   path,
 });
 
@@ -46,13 +46,13 @@ export default function MethodologyPage() {
     >
       <h2 id="data">Where the rates come from</h2>
       <p>
-        All rates are the European Central Bank&apos;s{" "}
+        All rates are the European Central Bank&rsquo;s{" "}
         <Ext href={ECB_RATES}>euro foreign exchange reference rates</Ext>: one rate per currency against the euro for
         each working day, from {fmtDate(dataset.firstDate)} to {fmtDate(dataset.lastDate)}, {fmtNumber(dataset.days)}{" "}
-        days in all. The ECB describes them this way: &quot;The reference rates are usually updated at around 16:00 CET
+        days in all. The ECB describes them this way: &ldquo;The reference rates are usually updated at around 16:00 CET
         every working day, except on TARGET closing days. They are based on the daily concertation procedure between
         central banks across Europe, which normally takes place around 14:10 CET. The reference rates are published for
-        information purposes only. Using the rates for transaction purposes is strongly discouraged.&quot;
+        information purposes only. Using the rates for transaction purposes is strongly discouraged.&rdquo;
       </p>
       <p>
         So each number is a snapshot of one moment in the European afternoon. It is not a closing price, it has no bid
@@ -95,13 +95,13 @@ export default function MethodologyPage() {
         <li>One position can be open at a time.</li>
         <li>
           A session ends when its days run out, when you end it, when the data runs out, or when the account reaches
-          zero. An open position is then closed at that day&apos;s rate.
+          zero. An open position is then closed at that day&rsquo;s rate.
         </li>
       </ul>
 
       <h2 id="rules">The trading rules</h2>
       <p>
-        In the formulas, <code>mid</code> is the pair&apos;s rate on a day, <code>pip</code> is 0.01 for pairs quoted in
+        In the formulas, <code>mid</code> is the pair&rsquo;s rate on a day, <code>pip</code> is 0.01 for pairs quoted in
         yen and 0.0001 otherwise, and <code>q2u</code> is the value of one unit of the quote currency in US dollars on
         that day (1 when the quote currency is the dollar).
       </p>
@@ -129,28 +129,28 @@ export default function MethodologyPage() {
       <p className="formula">margin = units × mid × q2u ÷ leverage</p>
       <p>
         Leverage starts at {DEFAULT_LEVERAGE}:1 and can be set to {LEVERAGE_OPTIONS.join(", ")} to 1. A position whose
-        margin is more than the account&apos;s equity is refused.
+        margin is more than the account&rsquo;s equity is refused.
       </p>
       <h3>Stop and target</h3>
       <p>
-        The stop is the chosen number of pips from the day&apos;s rate. The target is optional: {TARGET_OPTIONS.join(", ")}{" "}
+        The stop is the chosen number of pips from the day&rsquo;s rate. The target is optional: {TARGET_OPTIONS.join(", ")}{" "}
         times the stop distance, on the other side.
       </p>
       <h3>What happens on each new day</h3>
       <ol>
         <li>
-          <strong>Margin close-out.</strong> If equity is at or below {CLOSE_OUT_LEVEL * 100}% of the position&apos;s
+          <strong>Margin close-out.</strong> If equity is at or below {CLOSE_OUT_LEVEL * 100}% of the position&rsquo;s
           margin, the position is closed.
         </li>
         <li>
-          <strong>Stop.</strong> Otherwise, if the day&apos;s rate is at or beyond the stop, the position is closed.
+          <strong>Stop.</strong> Otherwise, if the day&rsquo;s rate is at or beyond the stop, the position is closed.
         </li>
         <li>
-          <strong>Target.</strong> Otherwise, if the day&apos;s rate is at or beyond the target, the position is closed.
+          <strong>Target.</strong> Otherwise, if the day&rsquo;s rate is at or beyond the target, the position is closed.
         </li>
       </ol>
       <p>
-        In every case the position is closed at that day&apos;s rate, less half the spread, and not at the level. This is
+        In every case the position is closed at that day&rsquo;s rate, less half the spread, and not at the level. This is
         the central simplification. With one rate a day there is no way to know what happened between two rates, so the
         Player does not pretend to. The consequence is that a stopped trade usually loses more than 1R and a trade that
         reaches its target usually earns more than planned, sometimes by a wide margin.
@@ -171,7 +171,7 @@ export default function MethodologyPage() {
         The {DEFAULT_LEVERAGE}:1 leverage, the close-out at {CLOSE_OUT_LEVEL * 100}% of margin and the floor at zero
         follow the measures the European Securities and Markets Authority agreed for retail accounts in 2018:{" "}
         <Ext href={ESMA}>
-          &quot;30:1 for major currency pairs&quot;, a margin close-out &quot;at 50% of minimum required margin&quot;
+          &ldquo;30:1 for major currency pairs&rdquo;, a margin close-out &ldquo;at 50% of minimum required margin&rdquo;
           and negative balance protection
         </Ext>
         . The Player applies 30:1 to every pair for simplicity; under those measures other pairs are limited to 20:1.{" "}
@@ -247,13 +247,13 @@ export default function MethodologyPage() {
         Practising on the minutes inside a day needs a different kind of tool. Three dedicated replay products are{" "}
         <AffiliateLink id="fx-replay" />, <AffiliateLink id="forex-tester" /> and <AffiliateLink id="tradingview" />.
         Forex Player has not used or tested them.{" "}
-        <Link href="/guides/forex-replay-tools-compared">Replay tools compared</Link> lists what each one&apos;s own
+        <Link href="/guides/forex-replay-tools-compared">Replay tools compared</Link> lists what each one&rsquo;s own
         pages say about accounts, free plans and data.
       </p>
 
       <h2 id="updates">Updates and corrections</h2>
       <p>
-        The dataset is refreshed by downloading the ECB&apos;s file again and regenerating every pair; the latest day
+        The dataset is refreshed by downloading the ECB&rsquo;s file again and regenerating every pair; the latest day
         included is shown on the home page and on each pair page. The code that implements these rules is tested against
         the worked examples above. If a number on the site looks wrong, write to the address on the{" "}
         <Link href="/contact">contact page</Link>.

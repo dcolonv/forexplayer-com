@@ -152,7 +152,7 @@ export const guide: Guide = {
           <p>
             The Player measures it on equity, which is the balance plus or minus the result of any open trade, taken
             once for each day of the session. It keeps track of the highest equity so far, compares each day with it,
-            and reports the largest gap as &quot;Largest drawdown&quot;, described there as the deepest fall from a
+            and reports the largest gap as &ldquo;Largest drawdown&rdquo;, described there as the deepest fall from a
             peak in equity.
           </p>
           <p>Six invented daily figures show how that works:</p>
@@ -301,14 +301,14 @@ export const guide: Guide = {
           <p>
             A drawdown does not need a run. One trade that is filled far beyond its stop can do the same work. In the
             Player, a long position in EUR/CHF opened on {fmtDate("2015-01-14")} at {rateText("EURCHF", "2015-01-14")},
-            sized to lose 1% with a stop 100 pips away, closes at the next day&apos;s rate of{" "}
+            sized to lose 1% with a stop 100 pips away, closes at the next day&rsquo;s rate of{" "}
             {rateText("EURCHF", "2015-01-15")} for {fmtR(francTrade.r)}: {pct(francShare)} of the account in one step,
             which needs {pct(gainFor(francShare))} to recover. It is in the{" "}
             <Link href="/scenarios/swiss-franc-2015">Swiss franc scenario</Link>.
           </p>
           <p>
             How win rate and the size of wins decide whether an account recovers at all is covered in{" "}
-            <Link href="/guides/risk-reward-and-win-rate">risk-reward and win rate</Link>. Regulators&apos; figures show
+            <Link href="/guides/risk-reward-and-win-rate">risk-reward and win rate</Link>. Regulators&rsquo; figures show
             that most retail accounts lose money, and they are set out in{" "}
             <Link href="/guides/how-many-forex-traders-lose-money">how many retail forex traders lose money</Link>.
           </p>

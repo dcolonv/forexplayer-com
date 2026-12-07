@@ -115,8 +115,8 @@ export const guide: Guide = {
     </>
   ),
   keyPoints: [
-    <>R is a trade&apos;s result divided by its planned risk in dollars. A full loss at the stop is −1R; a win twice the size of the risk is +2R.</>,
-    <>Expectancy is the mean R of all trades. Above zero, the session&apos;s trades made money on average for each unit risked.</>,
+    <>R is a trade&rsquo;s result divided by its planned risk in dollars. A full loss at the stop is −1R; a win twice the size of the risk is +2R.</>,
+    <>Expectancy is the mean R of all trades. Above zero, the session&rsquo;s trades made money on average for each unit risked.</>,
     <>Profit factor is dollars won divided by dollars lost. Above 1, more was won than lost.</>,
     <>Largest drawdown is the deepest fall in equity from an earlier peak, as a percentage of that peak.</>,
     <>
@@ -132,7 +132,7 @@ export const guide: Guide = {
         <>
           <p>
             The report opens with the return and the number of days played, then one sentence about the pair. The return
-            is the final equity divided by the starting balance, minus one. The sentence gives the pair&apos;s own change
+            is the final equity divided by the starting balance, minus one. The sentence gives the pair&rsquo;s own change
             over the same days: the rate on the last day divided by the rate on the first, minus one.
           </p>
           <p>
@@ -176,7 +176,7 @@ export const guide: Guide = {
               {fmtNumber(yenTrade.units)} units and its planned risk to {fmtMoney(yenTrade.riskUsd)}.
             </li>
             <li>
-              <strong>A trade closes at the day&apos;s published rate, not at its stop or target.</strong> The USD/JPY
+              <strong>A trade closes at the day&rsquo;s published rate, not at its stop or target.</strong> The USD/JPY
               trade had a target at 2R and closed at {fmtR(yenTrade.r)}, a result of {fmtSignedMoney(yenTrade.pnl)},
               because the rate that day was already beyond the target. It cuts the other way too: a long position in
               EUR/CHF opened on {fmtDate("2015-01-14")} with a 100-pip stop closed the next day at {fmtR(francTrade.r)},
@@ -198,11 +198,11 @@ export const guide: Guide = {
           <p>
             These three summarise the trades. To show the sums, take seven trades that each risked{" "}
             {fmtMoney(sampleRisk, "USD", 0)} and finished at {sampleR.map((r) => fmtR(r)).join(", ")}. The list is made up
-            for the arithmetic; the figures are what the Player&apos;s report would print for it.
+            for the arithmetic; the figures are what the Player&rsquo;s report would print for it.
           </p>
           <div className="table-wrap">
             <table>
-              <caption className="sr-only">How the report&apos;s trade statistics are calculated, with a worked list of seven trades</caption>
+              <caption className="sr-only">How the report&rsquo;s trade statistics are calculated, with a worked list of seven trades</caption>
               <thead>
                 <tr>
                   <th scope="col">Line in the report</th>
@@ -270,8 +270,8 @@ export const guide: Guide = {
           </p>
           <p>
             <strong>Profit factor</strong> asks the same question in dollars. Above 1, more was won than lost; below 1,
-            less. The report prints &quot;No losses&quot; when nothing was lost and a dash when there were no trades.
-            Expectancy and profit factor usually agree, but they can differ a little, because each trade&apos;s risk in
+            less. The report prints &ldquo;No losses&rdquo; when nothing was lost and a dash when there were no trades.
+            Expectancy and profit factor usually agree, but they can differ a little, because each trade&rsquo;s risk in
             dollars follows the balance at the time while R treats every trade alike.
           </p>
         </>
@@ -310,7 +310,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            It is the share of the session&apos;s days on which a position was held into the next day&apos;s rate. In
+            It is the share of the session&rsquo;s days on which a position was held into the next day&rsquo;s rate. In
             the USD/JPY example the position was open from the first day to the last, so it reads{" "}
             {fmtPct(yenSummary.exposurePct, 0, false)}.
           </p>
@@ -349,12 +349,12 @@ export const guide: Guide = {
             The report also leaves things out. It comes from a simulation that fills at one published rate a day, with a
             spread that is assumed and no financing charges, as <Link href="/methodology">how the Player works</Link>{" "}
             sets out. A good report shows that a plan was followed on past rates. It does not predict results with money,
-            and regulators&apos; figures show that most retail accounts lose:{" "}
+            and regulators&rsquo; figures show that most retail accounts lose:{" "}
             <Link href="/guides/how-many-forex-traders-lose-money">how many retail forex traders lose money</Link>.
           </p>
           <p>
-            To see a report of your own, open <Link href="/">the Player</Link>, place a few trades and press &quot;End
-            session&quot;.
+            To see a report of your own, open <Link href="/">the Player</Link>, place a few trades and press &ldquo;End
+            session&rdquo;.
           </p>
         </>
       ),

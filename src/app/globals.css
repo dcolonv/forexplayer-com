@@ -58,6 +58,22 @@ body {
   outline-color: var(--color-amber);
 }
 
+/* A heading reached by an in-page link keeps some air above it. */
+[id] {
+  scroll-margin-top: 1.25rem;
+}
+
+/* No double-tap zoom delay on controls, and a tap highlight in the site's own colour. */
+a,
+button,
+input,
+select,
+summary,
+label {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(255, 178, 36, 0.25);
+}
+
 ::selection {
   background: var(--color-amber);
   color: var(--color-ink);
@@ -187,6 +203,8 @@ body {
   border: 1px solid var(--color-rule);
   border-radius: 8px;
   background: #fbf9f4;
+  /* Keeps visually hidden cells (position: absolute) inside the scrolling box, so they cannot widen the page. */
+  position: relative;
 }
 
 .table-wrap table {

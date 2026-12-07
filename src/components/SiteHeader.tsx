@@ -10,12 +10,12 @@ export function SiteHeader() {
           <Wordmark />
         </Link>
         <nav aria-label="Main" className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
-          <ul className="flex gap-1 whitespace-nowrap text-[0.95rem] font-medium">
+          <ul className="flex gap-0 whitespace-nowrap text-[0.9rem] font-medium sm:gap-1 sm:text-[0.95rem]">
             {site.nav.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="block rounded-md px-2.5 py-2.5 text-ink/80 hover:bg-paper-deep hover:text-ink sm:py-1.5"
+                  className="block rounded-md px-2 py-2.5 text-ink/80 hover:bg-paper-deep hover:text-ink sm:px-2.5 sm:py-1.5"
                 >
                   {item.label}
                 </Link>

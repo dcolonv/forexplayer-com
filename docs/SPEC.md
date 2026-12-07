@@ -128,7 +128,7 @@ Validation: every number must be finite and greater than zero; risk at most 100%
 |---|---|---|---|
 | Daily euro reference rates, 1999-01-04 to 2026-12-04 (7,151 days) | ECB, `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip`, downloaded 2026-12-07. Reuse terms read at `https://www.ecb.europa.eu/services/disclaimer/html/index.en.html`: free use, the ECB cited as the source, modifications stated | `data/ecb/eurofxref-hist.csv` (source), `public/data/rates/<PAIR>.json` (generated: day offsets, rates, `q2u`), `src/data/generated/latest.json` (latest rate per currency) | By running `pnpm data:update`, which downloads the file and regenerates. Not scheduled at launch |
 | Pair list | chosen for this site | `src/data/pairs.ts` | by hand |
-| Scenarios | dates and facts from primary sources, figures computed from the rates | `src/data/scenarios.ts` | by hand |
+| Scenarios | dates and facts from primary sources, figures computed from the rates | `src/data/scenarios.tsx` | by hand |
 | Affiliate registry | vendor pages, verified on the date stored per entry | `src/data/affiliates.ts` | by hand |
 | AI crawler names | each vendor's documentation | `src/data/crawlers.ts` | by hand |
 
@@ -183,7 +183,7 @@ A scenario or guide is dropped from the launch if its facts cannot be verified a
 
 ## 7. Monetization
 
-- **Affiliate programs.** Forex Tester (guide 3, methodology "what the Player cannot do", Player report footer note). FX Replay (same). TradingView (guide 3). All through the registry and `AffiliateLink`; tracking parameters are added only when an ID is set.
+- **Affiliate programs.** Forex Tester, FX Replay and TradingView appear as affiliate links in two places only: guide 3 and the methodology section on intraday replay. The Player's report does not carry affiliate links; it links to guide 3, which has the disclosure above its first link (changed during the build, so that no commercial link sits inside the tool). All through the registry and `AffiliateLink`; tracking parameters are added only when an ID is set.
 - **Ad slots.** `below-report` under the Player's results area on the home, pair and scenario pages; `guide-mid` after the first section of a guide; `guide-end` and `page-end` at the end of guides, calculators and hubs. Nothing above a tool.
 - **Sponsorship.** `/advertise` offers a labelled "Supported by" line in the footer of the Player panel and sponsored guides marked as such. A sponsor is added through data.
 - **Newsletter.** Component prepared and off.

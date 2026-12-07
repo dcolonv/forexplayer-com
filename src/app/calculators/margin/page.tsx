@@ -10,7 +10,7 @@ const description =
   "The margin a forex position ties up at 20:1, 30:1, 50:1 or any leverage, in your account currency, with the 50% close-out level. Formula and worked examples.";
 
 export const metadata = pageMetadata({
-  title: "Forex margin calculator: margin required at any leverage",
+  title: "Forex margin calculator: margin at any leverage",
   description,
   path: "/calculators/margin",
 });
@@ -36,7 +36,7 @@ export default function Page() {
           <p>
             The conversion uses the base currency, not the quote currency: a position of 100,000 EUR/USD is 100,000
             euros, so a dollar account needs the price of a euro in dollars. The rate comes from the European Central
-            Bank&apos;s reference rates of {fmtDate(dataset.lastDate)} and can be overwritten.
+            Bank&rsquo;s reference rates of {fmtDate(dataset.lastDate)} and can be overwritten.
           </p>
           <p>
             The close-out level shown is half the margin. Under the EU and UK rules for retail accounts a provider must

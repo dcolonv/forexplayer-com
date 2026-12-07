@@ -12,6 +12,10 @@ import { topicLabels } from "@/content/guides/types";
 import { articleSchema, breadcrumbSchema, faqSchema, graph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
+// The whole page depends on the slug, so there is no shared shell to show before it.
+// Every known slug is prerendered, and this tells Next.js that waiting for the page is intended.
+export const instant = false;
+
 export function generateStaticParams() {
   return guides.map((guide) => ({ slug: guide.slug }));
 }
@@ -21,7 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/guides/[slug]">):
   const guide = guideBySlug(slug);
   if (!guide) return {};
   return pageMetadata({
-    title: guide.title,
+    title: guide.metaTitle ?? guide.title,
     description: guide.description,
     path: guidePath(guide),
     article: { published: guide.published, modified: guide.updated },

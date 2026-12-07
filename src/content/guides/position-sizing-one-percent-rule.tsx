@@ -78,7 +78,7 @@ export const guide: Guide = {
     </>,
     <>Round the result down, never up: rounding up risks more than the amount you chose.</>,
     <>
-      Sizing fixes the loss only if the stop is filled at its level. In this site&apos;s data a trade sized to lose 1%
+      Sizing fixes the loss only if the stop is filled at its level. In this site&rsquo;s data a trade sized to lose 1%
       lost {fmtPct(francShare, 2, false)} of the account when the Swiss franc floor broke.
     </>,
   ],
@@ -110,7 +110,7 @@ export const guide: Guide = {
           </ol>
           <p>
             The pip size is 0.0001 for most pairs and 0.01 for pairs quoted in yen, by market convention. The last term
-            of the formula matters when the pair is quoted in a currency other than the account&apos;s: the loss is then
+            of the formula matters when the pair is quoted in a currency other than the account&rsquo;s: the loss is then
             made in that currency and has to be converted.{" "}
             <Link href="/guides/pips-and-pip-value">What a pip is and what it is worth</Link> covers that conversion.
           </p>
@@ -128,7 +128,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            All three use a US dollar account and the European Central Bank&apos;s reference rates of{" "}
+            All three use a US dollar account and the European Central Bank&rsquo;s reference rates of{" "}
             {fmtDate(dataset.lastDate)}.
           </p>
           <div className="table-wrap">
@@ -203,8 +203,8 @@ export const guide: Guide = {
             On a small account the result can fall below one micro lot. With {fmtMoney(small.balance, "USD", 0)},{" "}
             {small.riskPct}% at risk and a stop {small.stopPips} pips away on EUR/USD, the formula gives{" "}
             {fmtNumber(smallResult.units)} units, which rounds down to nothing. The Player says so in plain words:
-            &quot;This risk is too small for the smallest position (1,000 units). Raise the risk or tighten the
-            stop.&quot;
+            &ldquo;This risk is too small for the smallest position (1,000 units). Raise the risk or tighten the
+            stop.&rdquo;
           </p>
         </>
       ),
@@ -253,7 +253,7 @@ export const guide: Guide = {
             subject of <Link href="/guides/drawdown-and-recovery">drawdown and recovery</Link>.
           </p>
           <p>
-            The Player&apos;s order ticket starts at 1% and accepts anything from 0.1% to 100%, so you can replay the
+            The Player&rsquo;s order ticket starts at 1% and accepts anything from 0.1% to 100%, so you can replay the
             same period at different settings and compare the reports.
           </p>
         </>
@@ -279,7 +279,7 @@ export const guide: Guide = {
           </p>
           <p>
             Sizing also says nothing about whether a strategy makes money. It limits what each loss costs; it does not
-            change how often losses come. Regulators&apos; figures show that most retail accounts lose money, and they
+            change how often losses come. Regulators&rsquo; figures show that most retail accounts lose money, and they
             are set out in{" "}
             <Link href="/guides/how-many-forex-traders-lose-money">how many retail forex traders lose money</Link>.
           </p>

@@ -32,6 +32,8 @@ export type Guide = {
   slug: string;
   /** The h1 and the <title>. */
   title: string;
+  /** A shorter <title> for search results, when the h1 is too long for one (55 characters at most). */
+  metaTitle?: string;
   /** For the search result: 50 to 160 characters, unique on the site. */
   description: string;
   /** One line for cards on hubs and for llms.txt. */

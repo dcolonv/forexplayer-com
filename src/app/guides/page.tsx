@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 const path = "/guides";
 const title = "Forex guides: practice, risk and how the market works";
 const description =
-  "Plain guides to practising forex without money, sizing a position, pips, leverage and margin, risk-reward, drawdown, and what regulators' figures say about retail results.";
+  "Plain guides to practising forex without money, position size, pips, leverage and margin, risk-reward, drawdown, and what regulators count about retail results.";
 
 export const metadata = pageMetadata({ title, description, path });
 

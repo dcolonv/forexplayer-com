@@ -21,7 +21,7 @@ export const guide: Guide = {
   slug: "who-trades-forex",
   title: "Who trades forex: the players in the currency market",
   description:
-    "The currency market turned over about $9.6 trillion a day in April 2025. Who does the trading, in what, where, and how small the retail share is, from the BIS survey.",
+    "The currency market turned over about $9.6 trillion a day in April 2025. Who trades, in what, where, and how small the retail share is, from the BIS survey.",
   summary: "Dealers and other financial institutions account for almost all of a market of about $9.6 trillion a day. Retail trading is a few percent.",
   topic: "market",
   published: "2026-12-07",
@@ -34,7 +34,7 @@ export const guide: Guide = {
     </>
   ),
   keyPoints: [
-    <>Turnover in currency markets averaged $9.6 trillion a day in April 2025 on the BIS&apos;s preliminary figures, 28% more than in 2022. The revised figure is $9.5 trillion.</>,
+    <>Turnover in currency markets averaged $9.6 trillion a day in April 2025 on the BIS&rsquo;s preliminary figures, 28% more than in 2022. The revised figure is $9.5 trillion.</>,
     <>Trading between reporting dealers was 46% of turnover and trading with other financial institutions 50%. Customers outside finance were 5%.</>,
     <>Spot trades, the kind a retail trader thinks of, were 31% of turnover. Foreign exchange swaps were the largest part at 42%.</>,
     <>The US dollar was on one side of 89.2% of all trades, and the dollar against the euro was the most traded pair at 21.2%.</>,
@@ -50,11 +50,11 @@ export const guide: Guide = {
             Every three years the Bank for International Settlements (BIS) asks central banks around the world to survey
             their dealers. The survey of April 2025 found turnover of{" "}
             <Ext href={sources.preliminary}>
-              &quot;$9.6 trillion per day in April 2025&quot;, &quot;up 28% from $7.5 trillion&quot;
+              &ldquo;$9.6 trillion per day in April 2025&rdquo;, &ldquo;up 28% from $7.5 trillion&rdquo;
             </Ext>{" "}
             three years earlier. Those were preliminary results. The BIS later{" "}
-            <Ext href={sources.revised}>revised the figure</Ext> to &quot;$9.5 trillion per day in April 2025, a 27%
-            increase&quot;, and the <Ext href={sources.final}>final results</Ext> were released in June 2026. The shares
+            <Ext href={sources.revised}>revised the figure</Ext> to &ldquo;$9.5 trillion per day in April 2025, a 27%
+            increase&rdquo;, and the <Ext href={sources.final}>final results</Ext> were released in June 2026. The shares
             quoted below are from the preliminary release.
           </p>
           <p>
@@ -97,12 +97,12 @@ export const guide: Guide = {
           </div>
           <p>
             Reporting dealers are the institutions that take part in the survey, for the most part large banks.
-            &quot;Other financial institutions&quot; is the
-            BIS&apos;s category for financial firms that are not reporting dealers. Non-financial customers are those
+            &ldquo;Other financial institutions&rdquo; is the
+            BIS&rsquo;s category for financial firms that are not reporting dealers. Non-financial customers are those
             outside finance, such as companies. The shares are rounded, which is why they add to 101%.
           </p>
           <p>
-            So the answer to &quot;who is on the other side?&quot; is, in 96 trades out of 100 by value, a bank or
+            So the answer to &ldquo;who is on the other side?&rdquo; is, in 96 trades out of 100 by value, a bank or
             another financial firm.
           </p>
         </>
@@ -114,7 +114,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            Less than a third of turnover is spot trading, the exchange of one currency for another at today&apos;s
+            Less than a third of turnover is spot trading, the exchange of one currency for another at today&rsquo;s
             price. Most of the rest is contracts that fix an exchange for a later date.
           </p>
           <div className="table-wrap">
@@ -157,7 +157,7 @@ export const guide: Guide = {
             </table>
           </div>
           <p>
-            The exchange rates on this site are the European Central Bank&apos;s reference rates, which record where
+            The exchange rates on this site are the European Central Bank&rsquo;s reference rates, which record where
             each currency stood against the euro on a given afternoon.{" "}
             <Link href="/methodology">How the Player works</Link> explains what they are and are not.
           </p>
@@ -170,7 +170,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            The US dollar was &quot;on one side of 89.2% of all trades&quot;. The euro was in 28.9%, the yen in 16.8%,
+            The US dollar was &ldquo;on one side of 89.2% of all trades&rdquo;. The euro was in 28.9%, the yen in 16.8%,
             sterling in 10.2% and the renminbi in 8.5%. Because every trade involves two currencies, these shares add up
             to 200% across all currencies, not 100%.
           </p>
@@ -236,7 +236,7 @@ export const guide: Guide = {
         <>
           <p>
             There is no central exchange: currencies are traded over the counter, between the parties to each trade, and
-            the survey reports turnover by the country in which it is traded. Four centres &quot;accounted for 75%&quot; of turnover: the United
+            the survey reports turnover by the country in which it is traded. Four centres &ldquo;accounted for 75%&rdquo; of turnover: the United
             Kingdom with approximately 38%, the United States with approximately 19%, Singapore with 11.8% and Hong Kong
             with 7.0%.
           </p>
@@ -249,17 +249,17 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            At the edge. The 2025 survey&apos;s tables put &quot;retail-driven&quot; turnover at ${retailBillions}{" "}
+            At the edge. The 2025 survey&rsquo;s tables put &ldquo;retail-driven&rdquo; turnover at ${retailBillions}{" "}
             billion a day. The BIS does not state a share; dividing by the preliminary total gives about{" "}
             {fmtPct(retailShare, 1, false)}. The last time the BIS gave a share itself, in its{" "}
-            <Ext href={sources.survey2013}>analysis of the 2013 survey</Ext>, it wrote that &quot;retail trading accounted
-            for 3.5% and 3.8% of total and spot turnover, respectively&quot;.
+            <Ext href={sources.survey2013}>analysis of the 2013 survey</Ext>, it wrote that &ldquo;retail trading accounted
+            for 3.5% and 3.8% of total and spot turnover, respectively&rdquo;.
           </p>
           <p>
             A retail trader does not trade in the inter-dealer market. In the US the counterparty is one of the{" "}
             <Ext href={sources.cftc}>registered forex dealers</Ext> the CFTC supervises. In the EU and the UK, leveraged
             currency trading reaches retail clients as contracts for difference sold by a provider, which is the product
-            the regulators&apos; leverage limits and loss statistics are about.
+            the regulators&rsquo; leverage limits and loss statistics are about.
           </p>
           <p>
             Two things follow. A retail order is far too small to move a price, so a retail trader takes the price

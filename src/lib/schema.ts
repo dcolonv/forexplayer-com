@@ -5,6 +5,9 @@ import { absoluteUrl, site } from "@/site.config";
 const organizationId = `${site.url}/#organization`;
 const websiteId = `${site.url}/#website`;
 
+/** A reference to the publisher that also names it, so that it stands alone on pages without the full Organization node. */
+const publisherRef = () => ({ "@type": "Organization", "@id": organizationId, name: site.publisherName || site.name, url: site.url });
+
 export function organizationSchema() {
   return {
     "@type": "Organization",
@@ -38,7 +41,7 @@ export function webApplicationSchema(input: { name: string; description: string;
     operatingSystem: "Any (runs in a web browser)",
     isAccessibleForFree: true,
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-    publisher: { "@id": organizationId },
+    publisher: publisherRef(),
   };
 }
 
@@ -65,8 +68,8 @@ export function articleSchema(input: { title: string; description: string; path:
     dateModified: input.modified,
     inLanguage: site.language,
     image: absoluteUrl("/opengraph-image"),
-    author: { "@id": organizationId },
-    publisher: { "@id": organizationId },
+    author: publisherRef(),
+    publisher: publisherRef(),
   };
 }
 

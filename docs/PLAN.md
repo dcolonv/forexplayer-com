@@ -8,7 +8,7 @@ Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a com
 - [x] Read the bundled framework docs listed in the build guide, then the React companion skills
 - [x] `agent-browser` CLI available; `next dev` running and `next-dev-loop` preflight passes
 - [x] `src/site.config.ts` with name, `https://forexplayer.com`, language, nav, empty monetization IDs
-- [ ] Remove scaffold leftovers; `CLAUDE.md` with project conventions
+- [x] Remove scaffold leftovers; `CLAUDE.md` with project conventions
 - [x] Commit: scaffold
 
 ## M1 · Data
@@ -22,8 +22,8 @@ Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a com
 ## M2 · Identity and layout
 - [x] Theme tokens (palette, type, spacing) and fonts (Archivo, IBM Plex Sans, IBM Plex Mono)
 - [x] Header with wordmark and nav, footer with attribution and risk statement, page container, prose layout
-- [ ] Favicon, app icon, Open Graph image
-- [ ] Commit: layout and identity
+- [x] Favicon, app icon, Open Graph image
+- [x] Commit: layout and identity
 
 ## M3 · The Player
 - [x] `src/lib/engine.ts`: sizing, fills, levels, daily evaluation, close-out, zero floor, session statistics
@@ -72,26 +72,26 @@ Built from [SPEC.md](SPEC.md). Each milestone ends with the site building, a com
 - [x] Guide 10: How many retail forex traders lose money
 - [x] Guide 11: How to read a replay session report
 - [x] `/advertise`; newsletter component prepared and off
-- [ ] Internal links between guides, calculators, scenarios and the Player
-- [ ] Commit: guides, monetization ready and switched off
+- [x] Internal links between guides, calculators, scenarios and the Player
+- [x] Commit: guides, monetization ready and switched off
 
 ## M7 · Trust and search
 - [x] Methodology, About, Editorial policy, Contact, Privacy, Terms, Disclosure
-- [ ] `seo` and `seo-geo` companion skills read; per-page titles, descriptions, canonicals and share image; sitemap, robots, RSS, JSON-LD, `llms.txt`
+- [x] `seo` and `seo-geo` companion skills read; per-page titles, descriptions, canonicals and share image; sitemap, robots, RSS, JSON-LD, `llms.txt`
 - [x] Unknown addresses return 404, including an unknown slug under each dynamic route
 - [x] Analytics component
-- [ ] Verified in the running app with `next-dev-loop`
-- [ ] Commit: trust pages and search plumbing
+- [x] Verified in the running app with `next-dev-loop`
+- [x] Commit: trust pages and search plumbing
 
 ## M8 · Verify
-- [ ] `lint`, tests, `build` pass; route table has no unintended dynamic pages
-- [ ] `site_check.py` against the local production server: no errors, warnings resolved or explained
-- [ ] Lighthouse `seo` and `agentic-browsing` run on home, a calculator, a hub and a guide; `seo-audit` worked through; defects fixed, not-measured items moved to LAUNCH.md
-- [ ] AI crawlers get status 200 and the main content in the HTML; `/llms.txt` answers and lists real pages
-- [ ] Interface code reviewed with `web-design-guidelines`; findings fixed
-- [ ] Site opened with `agent-browser`: the Player used with real input, desktop and phone sizes, screenshots reviewed, no console errors
-- [ ] README rewritten for this project
-- [ ] Commit and push: ready to deploy
+- [x] `lint`, tests, `build` pass; route table has no unintended dynamic pages
+- [x] `site_check.py` against the local production server: no errors, warnings resolved or explained
+- [x] Lighthouse `seo` and `agentic-browsing` run on home, a calculator, a hub and a guide; `seo-audit` worked through; defects fixed, not-measured items moved to LAUNCH.md
+- [x] AI crawlers get status 200 and the main content in the HTML; `/llms.txt` answers and lists real pages
+- [x] Interface code reviewed with `web-design-guidelines`; findings fixed
+- [x] Site opened with `agent-browser`: the Player used with real input, desktop and phone sizes, screenshots reviewed, no console errors
+- [x] README rewritten for this project
+- [x] Commit and push: ready to deploy
 
 ## M9 · Publish
 - [ ] Vercel project created and linked; repository connected

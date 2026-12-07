@@ -53,7 +53,7 @@ export const guide: Guide = {
     <>Replay is done by hand, one decision at a time. A backtest applies a fixed rule to the whole history automatically.</>,
     <>The main risk in replay is hindsight: remembering what the market did next. Hiding the dates removes most of it.</>,
     <>
-      With one rate a day, a stop is checked once a day. In the Player&apos;s data a {francStopPips}-pip stop on EUR/CHF
+      With one rate a day, a stop is checked once a day. In the Player&rsquo;s data a {francStopPips}-pip stop on EUR/CHF
       set on {fmtDate("2015-01-14")} closed at {fmtR(francTrade.r)}.
     </>,
   ],
@@ -70,7 +70,7 @@ export const guide: Guide = {
           </p>
           <p>
             The name comes from charting software. TradingView, for example, lists{" "}
-            <Ext href={sources.tradingviewPricing}>&quot;Trading in bar replay&quot;</Ext> among the features of its
+            <Ext href={sources.tradingviewPricing}>&ldquo;Trading in bar replay&rdquo;</Ext> among the features of its
             plans. The idea is the same in every tool: the chart is real, the future is hidden, and the decisions are
             yours.
           </p>
@@ -216,9 +216,9 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            The Player&apos;s data is the European Central Bank&apos;s reference rate: one rate per pair per day, from{" "}
-            {fmtDate(dataset.firstDate)}. It does not know the day&apos;s high or low, so it draws a line instead of
-            candlesticks, and it can only act once a day. Every order is filled at the day&apos;s published rate, adjusted
+            The Player&rsquo;s data is the European Central Bank&rsquo;s reference rate: one rate per pair per day, from{" "}
+            {fmtDate(dataset.firstDate)}. It does not know the day&rsquo;s high or low, so it draws a line instead of
+            candlesticks, and it can only act once a day. Every order is filled at the day&rsquo;s published rate, adjusted
             by half an assumed spread, and stops and targets are checked against that one rate.
           </p>
           <p>

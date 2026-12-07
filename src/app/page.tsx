@@ -137,7 +137,7 @@ export default function Home() {
                   You start with {fmtMoney(START_BALANCE, "USD", 0)} on paper and hold one position at a time.
                 </li>
                 <li>
-                  Trades are filled at the day&apos;s published rate, plus or minus half an assumed spread that you can
+                  Trades are filled at the day&rsquo;s published rate, plus or minus half an assumed spread that you can
                   change.
                 </li>
                 <li>
@@ -145,7 +145,7 @@ export default function Home() {
                   rounded down to 1,000 units.
                 </li>
                 <li>
-                  Stops and targets are checked once a day. If the day&apos;s rate is beyond the level, the trade closes
+                  Stops and targets are checked once a day. If the day&rsquo;s rate is beyond the level, the trade closes
                   at that rate, not at the level, so a loss can be larger than planned.
                 </li>
                 <li>
@@ -220,7 +220,7 @@ export default function Home() {
 
         <section aria-labelledby="pairs" className="mt-16">
           <SectionTitle id="pairs" kicker="Pairs">
-            Fourteen pairs, each with its own history page
+            {pairs.length} pairs, each with its own history page
           </SectionTitle>
           <ul className="mt-6 flex flex-wrap gap-2">
             {pairs.map((p) => (

@@ -85,7 +85,7 @@ export const guide: Guide = {
     <>
       When the pair is quoted in another currency the pip value moves with the exchange rate. One pip on 100,000 USD/JPY
       has been worth between {fmtMoney(yenPipAt(yenRange.high.rate))} and {fmtMoney(yenPipAt(yenRange.low.rate))} in this
-      site&apos;s data.
+      site&rsquo;s data.
     </>,
     <>
       A pip count says nothing about the size of a move until you know the pair: in {lastFullYear} EUR/USD changed by{" "}
@@ -99,8 +99,8 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            The US Commodity Futures Trading Commission&apos;s glossary defines it in one line:{" "}
-            <Ext href={sources.cftc}>&quot;Pip: The smallest price unit of a commodity or currency.&quot;</Ext> In the
+            The US Commodity Futures Trading Commission&rsquo;s glossary defines it in one line:{" "}
+            <Ext href={sources.cftc}>&ldquo;Pip: The smallest price unit of a commodity or currency.&rdquo;</Ext> In the
             currency market the unit is fixed by convention, not by a rule: the fourth decimal place for most pairs and
             the second decimal place for pairs quoted in yen.
           </p>
@@ -208,7 +208,7 @@ export const guide: Guide = {
           <p>
             Every pair quoted in dollars comes to exactly {fmtMoney(eurUsd.value)}. The others depend on what the quote
             currency is worth in dollars that day. Each pair has its own page under{" "}
-            <Link href="/pairs">currency pairs</Link>, with its history in this site&apos;s data.
+            <Link href="/pairs">currency pairs</Link>, with its history in this site&rsquo;s data.
           </p>
         </>
       ),
@@ -223,7 +223,7 @@ export const guide: Guide = {
             for 100,000 units, but the dollar value of 1,000 yen moves with USD/JPY itself.
           </p>
           <p>
-            The range in this site&apos;s data is wide. At the pair&apos;s lowest reference rate,{" "}
+            The range in this site&rsquo;s data is wide. At the pair&rsquo;s lowest reference rate,{" "}
             {fmtRate(yenRange.low.rate, 2)} on {fmtDate(yenRange.low.date)}, one pip on 100,000 units was worth{" "}
             {fmtMoney(yenPipAt(yenRange.low.rate))}. At its highest, {fmtRate(yenRange.high.rate, 2)} on{" "}
             {fmtDate(yenRange.high.date)}, it was worth {fmtMoney(yenPipAt(yenRange.high.rate))}. The same position with
@@ -253,7 +253,7 @@ export const guide: Guide = {
             rate for EUR/USD changed by {fmtNumber(eurUsd.avgDailyPips, 0)} pips from one day to the next on average,
             USD/JPY by {fmtNumber(usdJpy.avgDailyPips, 0)} and USD/ZAR by {fmtNumber(usdZar.avgDailyPips, 0)}. A stop 50
             pips away is {fmtNumber(50 / eurUsd.avgDailyPips, 1)} times the average daily change on EUR/USD and{" "}
-            {fmtPct((50 / usdZar.avgDailyPips) * 100, 0, false)} of it on USD/ZAR. This is why the Player suggests a stop from the pair&apos;s own recent movement (twice its average
+            {fmtPct((50 / usdZar.avgDailyPips) * 100, 0, false)} of it on USD/ZAR. This is why the Player suggests a stop from the pair&rsquo;s own recent movement (twice its average
             daily change over the previous 20 days) and why its assumed spread is 1 pip on the major pairs and 100 pips
             on USD/ZAR and USD/MXN.
           </p>
@@ -273,11 +273,11 @@ export const guide: Guide = {
           <p>
             Position sizing runs the same sum backwards: start from the money you accept losing and divide by the stop.{" "}
             <Link href="/guides/position-sizing-one-percent-rule">The 1% rule worked out</Link> goes through it step by
-            step. The Player&apos;s order ticket does both at once and shows the units, the lots and the dollars at risk
+            step. The Player&rsquo;s order ticket does both at once and shows the units, the lots and the dollars at risk
             before a trade is placed.
           </p>
           <p>
-            None of this arithmetic makes a trade more likely to work. Regulators&apos; figures show that most retail
+            None of this arithmetic makes a trade more likely to work. Regulators&rsquo; figures show that most retail
             accounts lose money, and they are set out in{" "}
             <Link href="/guides/how-many-forex-traders-lose-money">how many retail forex traders lose money</Link>.
           </p>

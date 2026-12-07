@@ -33,8 +33,8 @@ export const guide: Guide = {
     <>
       Which replay tool fits depends on the size of bar you trade and on what you are willing to sign up for. For
       decisions that play out over days, Forex Player needs no account and costs nothing, but it has one rate a day and
-      nothing finer. For intraday charts you need a charting or backtesting product, and each one limits its free tier in
-      a different way. This page repeats what each vendor&apos;s own page said on {checked}.
+      nothing finer. For anything shorter than a day you need a charting or backtesting product, and each one limits its free
+      tier in a different way. This page repeats what each vendor&rsquo;s own page said on {checked}.
     </>
   ),
   keyPoints: [
@@ -43,18 +43,18 @@ export const guide: Guide = {
       per day, so no intraday prices and no candlesticks.
     </>,
     <>
-      FX Replay&apos;s free plan, as its pricing page said on {checked}: &quot;2 backtesting sessions&quot;, &quot;1
-      indicator&quot; and 50 trades per session, after signing up.
+      FX Replay&rsquo;s free plan, as its pricing page said on {checked}: &ldquo;2 backtesting sessions&rdquo;, &ldquo;1
+      indicator&rdquo; and 50 trades per session, after signing up.
     </>,
     <>
-      Forex Tester Online&apos;s free plan needs a sign-up and is described as &quot;No credit card. No trial
-      clock.&quot;, with 100 days and 100 trades per project and 3 active projects.
+      Forex Tester Online&rsquo;s free plan needs a sign-up and is described as &ldquo;No credit card. No trial
+      clock.&rdquo;, with 100 days and 100 trades per project and 3 active projects.
     </>,
     <>
-      TradingView lists &quot;Trading in bar replay&quot; as included on every plan. Its Basic plan does not include
+      TradingView lists &ldquo;Trading in bar replay&rdquo; as included on every plan. Its Basic plan does not include
       minute-by-minute history.
     </>,
-    <>MetaTrader 5&apos;s Strategy Tester is built for testing automated trading robots, not for trading a replay by hand.</>,
+    <>MetaTrader 5&rsquo;s Strategy Tester is built for testing automated trading robots, not for trading a replay by hand.</>,
   ],
   sections: [
     {
@@ -72,8 +72,9 @@ export const guide: Guide = {
             <li>
               <strong>Practising on charts finer than a day.</strong> Forex Player cannot do this. The products to look
               at are <AffiliateLink id="fx-replay" />, <AffiliateLink id="forex-tester" />,{" "}
-              <AffiliateLink id="tradingview" /> and <Ext href={sources.luxalgo}>LuxAlgo&apos;s replay</Ext>. Each asks
-              for an account, and each pricing page lists the timeframes and history a plan includes.
+              <AffiliateLink id="tradingview" /> and <Ext href={sources.luxalgo}>LuxAlgo&rsquo;s replay</Ext>. Each asks
+              for an account. Before choosing, check on the vendor&rsquo;s own page which timeframes and how much history
+              a plan includes.
             </li>
             <li>
               <strong>Replay on the charts you already use.</strong> If you chart on TradingView, trading in bar replay
@@ -113,7 +114,7 @@ export const guide: Guide = {
                     <AffiliateLink id="forex-tester" />
                   </th>
                   <td>Web app. A desktop version for Windows is sold under a one-time licence</td>
-                  <td>Sign-up needed. &quot;No credit card. No trial clock.&quot; 100 days and 100 trades per project, 3 active projects</td>
+                  <td>Sign-up needed. &ldquo;No credit card. No trial clock.&rdquo; 100 days and 100 trades per project, 3 active projects</td>
                   <td>
                     <Ext href={sources.forexTesterFree}>Free plan page</Ext>
                   </td>
@@ -123,14 +124,14 @@ export const guide: Guide = {
                     <AffiliateLink id="fx-replay" />
                   </th>
                   <td>Backtesting and replay in the browser</td>
-                  <td>Sign-up needed. &quot;2 backtesting sessions&quot;, &quot;1 indicator&quot;, 50 trades per session</td>
+                  <td>Sign-up needed. &ldquo;2 backtesting sessions&rdquo;, &ldquo;1 indicator&rdquo;, 50 trades per session</td>
                   <td>
                     <Ext href={sources.fxReplayPricing}>Pricing page</Ext>
                   </td>
                 </tr>
                 <tr>
                   <th scope="row">LuxAlgo replay</th>
-                  <td>Replay on LuxAlgo&apos;s charts</td>
+                  <td>Replay on LuxAlgo&rsquo;s charts</td>
                   <td>A free account is needed. Free charts are capped at 5,000 historical bars</td>
                   <td>
                     <Ext href={sources.luxalgo}>Replay feature page</Ext>
@@ -148,7 +149,7 @@ export const guide: Guide = {
                   <th scope="row">TradesViz</th>
                   <td>Trading simulator</td>
                   <td>
-                    Guest demo with &quot;No signup required&quot;, on S&amp;P futures or one Indian stock. The free Daily
+                    Guest demo with &ldquo;No signup required&rdquo;, on S&amp;P futures or one Indian stock. The free Daily
                     Drill needs a free account. Any symbol on any date needs the Platinum plan
                   </td>
                   <td>
@@ -161,8 +162,8 @@ export const guide: Guide = {
                   </th>
                   <td>Charting platform with bar replay</td>
                   <td>
-                    &quot;Trading in bar replay: Included&quot; on all plans. On the Basic plan, &quot;Historical data by
-                    the minute: Not included&quot;; daily and longer timeframes are all available
+                    &ldquo;Trading in bar replay: Included&rdquo; on all plans. On the Basic plan, &ldquo;Historical data by
+                    the minute: Not included&rdquo;; daily and longer timeframes are all available
                   </td>
                   <td>
                     <Ext href={sources.tradingviewPricing}>Pricing page</Ext>
@@ -180,7 +181,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            By reading each vendor&apos;s own pages on {checked} and writing down what they state. Nothing on this page
+            By reading each vendor&rsquo;s own pages on {checked} and writing down what they state. Nothing on this page
             is a test result, and no product here has been scored or ranked. After Forex Player the tools are listed in
             alphabetical order.
           </p>
@@ -194,7 +195,7 @@ export const guide: Guide = {
               <strong>Is an account needed?</strong> Some tools start at once, others after a sign-up.
             </li>
             <li>
-              <strong>What does the free tier allow?</strong> Limits are quoted in the vendor&apos;s words where the
+              <strong>What does the free tier allow?</strong> Limits are quoted in the vendor&rsquo;s words where the
               page gave them.
             </li>
             <li>
@@ -202,7 +203,7 @@ export const guide: Guide = {
             </li>
           </ol>
           <p>
-            Where a vendor&apos;s page did not answer one of these, the table says nothing instead of guessing. Prices
+            Where a vendor&rsquo;s page did not answer one of these, the table says nothing instead of guessing. Prices
             are left out on purpose, because they change: each row links to the page that carries them. Plans change
             too, so treat the limits above as a snapshot and confirm them at the link.
           </p>
@@ -221,32 +222,32 @@ export const guide: Guide = {
           <h3>Forex Tester Online</h3>
           <p>
             <AffiliateLink id="forex-tester" /> is a web app. Its <Ext href={sources.forexTesterFree}>free plan</Ext>{" "}
-            needs a sign-up and is described as &quot;No credit card. No trial clock.&quot; The stated limits are 100
+            needs a sign-up and is described as &ldquo;No credit card. No trial clock.&rdquo; The stated limits are 100
             days and 100 trades per project, with 3 active projects. Forex Tester also sells a desktop version for
             Windows under a one-time licence.
           </p>
           <h3>FX Replay</h3>
           <p>
             <AffiliateLink id="fx-replay" /> runs in the browser and requires a sign-up. Its{" "}
-            <Ext href={sources.fxReplayPricing}>pricing page</Ext> lists the free plan as &quot;2 backtesting
-            sessions&quot; and &quot;1 indicator&quot;, with 50 trades per session.
+            <Ext href={sources.fxReplayPricing}>pricing page</Ext> lists the free plan as &ldquo;2 backtesting
+            sessions&rdquo; and &ldquo;1 indicator&rdquo;, with 50 trades per session.
           </p>
           <h3>LuxAlgo replay</h3>
           <p>
-            <Ext href={sources.luxalgo}>LuxAlgo&apos;s replay feature</Ext> needs a free account. Its free charts are
+            <Ext href={sources.luxalgo}>LuxAlgo&rsquo;s replay feature</Ext> needs a free account. Its free charts are
             capped at 5,000 historical bars, so how far back you can go depends on the timeframe you choose.
           </p>
           <h3>TradesViz</h3>
           <p>
-            The <Ext href={sources.tradesviz}>TradesViz simulator</Ext> has a guest demo with &quot;No signup
-            required&quot;, limited to S&amp;P futures or one Indian stock. Its free Daily Drill needs a free account,
+            The <Ext href={sources.tradesviz}>TradesViz simulator</Ext> has a guest demo with &ldquo;No signup
+            required&rdquo;, limited to S&amp;P futures or one Indian stock. Its free Daily Drill needs a free account,
             and replaying any symbol on any date needs the Platinum plan.
           </p>
           <h3>TradingView</h3>
           <p>
-            <AffiliateLink id="tradingview" /> lists &quot;Trading in bar replay: Included&quot; on all plans on its{" "}
-            <Ext href={sources.tradingviewPricing}>pricing page</Ext>. The Basic plan shows &quot;Historical data by the
-            minute: Not included&quot;, while daily and longer timeframes are all available.
+            <AffiliateLink id="tradingview" /> lists &ldquo;Trading in bar replay: Included&rdquo; on all plans on its{" "}
+            <Ext href={sources.tradingviewPricing}>pricing page</Ext>. The Basic plan shows &ldquo;Historical data by the
+            minute: Not included&rdquo;, while daily and longer timeframes are all available.
           </p>
         </>
       ),
@@ -262,7 +263,7 @@ export const guide: Guide = {
             from the risk and stop you enter, applies a leverage limit and a margin close-out, and ends each session with
             a report. It is free, it asks for no account, and it keeps your last sessions in your own browser.
           </p>
-          <p>Its limits are the limits of its data, the European Central Bank&apos;s reference rates:</p>
+          <p>Its limits are the limits of its data, the European Central Bank&rsquo;s reference rates:</p>
           <ul>
             <li>One rate per pair per day. There are no intraday prices, so nothing shorter than a day can be practised.</li>
             <li>No highs or lows, so the chart is a line and there are no candlesticks.</li>
@@ -270,7 +271,7 @@ export const guide: Guide = {
               Reference rates are published for information. They are not prices anyone could have traded at, and the
               spread the Player applies is an assumption you can change.
             </li>
-            <li>A stop or target is checked once a day and filled at that day&apos;s rate, not at its level.</li>
+            <li>A stop or target is checked once a day and filled at that day&rsquo;s rate, not at its level.</li>
             <li>{pairs.length} pairs, one position at a time, a US dollar account, and no financing charges.</li>
           </ul>
           <p>
@@ -310,7 +311,7 @@ export const guide: Guide = {
           </ul>
           <p>
             Whatever the tool, a replay record shows how you decided on past charts. It does not predict results with
-            money, and most retail accounts that trade for real lose, as the regulators&apos; figures in{" "}
+            money, and most retail accounts that trade for real lose, as the regulators&rsquo; figures in{" "}
             <Link href="/guides/how-many-forex-traders-lose-money">how many retail forex traders lose money</Link> show.
           </p>
         </>

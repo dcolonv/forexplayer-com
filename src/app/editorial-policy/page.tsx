@@ -23,7 +23,7 @@ export default function EditorialPolicyPage() {
       <h2 id="sources">Where facts come from</h2>
       <ul>
         <li>
-          <strong>Exchange rates</strong> come from the European Central Bank&apos;s reference rates. Every rate,
+          <strong>Exchange rates</strong> come from the European Central Bank&rsquo;s reference rates. Every rate,
           percentage change, high, low and trade result on the site is calculated from that data when the site is built.
           None is typed by hand.
         </li>
@@ -37,8 +37,8 @@ export default function EditorialPolicyPage() {
           set or measured them, linked to the page where the figure appears.
         </li>
         <li>
-          <strong>Products</strong> are described only from the vendor&apos;s own pages, with the date they were read.
-          Prices are not repeated here because they change; the vendor&apos;s pricing page is linked instead.
+          <strong>Products</strong> are described only from the vendor&rsquo;s own pages, with the date they were read.
+          Prices are not repeated here because they change; the vendor&rsquo;s pricing page is linked instead.
         </li>
         <li>
           <strong>Conventions</strong> such as pip and lot sizes are presented as market conventions, not as sourced
@@ -57,7 +57,7 @@ export default function EditorialPolicyPage() {
       </ul>
       <p>
         Every page that touches on trading with real money says that most retail accounts lose, and links to{" "}
-        <Link href="/guides/how-many-forex-traders-lose-money">the regulators&apos; figures</Link>.
+        <Link href="/guides/how-many-forex-traders-lose-money">the regulators&rsquo; figures</Link>.
       </p>
 
       <h2 id="how-written">How pages are written</h2>
@@ -65,10 +65,10 @@ export default function EditorialPolicyPage() {
         Guides and scenario accounts are researched and written with AI assistance and checked against the sources they
         cite. The sources are listed at the foot of each page so that you can check them too. Worked examples are run
         through the same code as the <Link href="/">Player</Link> and the <Link href="/calculators">calculators</Link>,
-        and that code is tested against the examples in the site&apos;s specification.
+        and that code is tested against the examples in the site&rsquo;s specification.
       </p>
       <p>
-        Each page shows the date it was last updated. The site&apos;s editor answers for what is published and can be
+        Each page shows the date it was last updated. The site&rsquo;s editor answers for what is published and can be
         reached at <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
       </p>
 
@@ -83,7 +83,7 @@ export default function EditorialPolicyPage() {
       <h2 id="corrections">Corrections</h2>
       <p>
         If you find an error, write to <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a> with the page and
-        the sentence. A confirmed error is corrected on the page and the page&apos;s updated date is changed. A
+        the sentence. A confirmed error is corrected on the page and the page&rsquo;s updated date is changed. A
         correction that alters a figure or a conclusion is noted on the page.
       </p>
     </TrustPage>

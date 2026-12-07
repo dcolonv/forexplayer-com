@@ -32,7 +32,7 @@ export const guide: Guide = {
   lead: (
     <>
       There are three ways to practise forex without money: replay past rates and trade them as if they were live, place
-      pretend trades on a broker&apos;s demo account, or write a rule down and test it against history. Replay gives the
+      pretend trades on a broker&rsquo;s demo account, or write a rule down and test it against history. Replay gives the
       most decisions per hour, a demo teaches the platform and the pace of a live market, and a rule test checks the rule
       instead of you. None of them shows how you behave when the money is real.
     </>
@@ -45,7 +45,7 @@ export const guide: Guide = {
     <>A demo account runs at the speed of the market, so a trade held for two weeks takes two weeks to practise.</>,
     <>Testing a written rule against history measures the rule. Replay and demo trading measure your decisions.</>,
     <>
-      Practice results are not a forecast of results with money. Regulators&apos; figures show that most retail accounts
+      Practice results are not a forecast of results with money. Regulators&rsquo; figures show that most retail accounts
       lose.
     </>,
   ],
@@ -76,7 +76,7 @@ export const guide: Guide = {
                 </tr>
                 <tr>
                   <th scope="row">Demo account</th>
-                  <td>Place orders with pretend money on a broker&apos;s platform while prices move live</td>
+                  <td>Place orders with pretend money on a broker&rsquo;s platform while prices move live</td>
                   <td>Learning the platform and its order types; feeling the real pace of a market</td>
                   <td>Speed: one day of practice per day of market</td>
                 </tr>
@@ -129,7 +129,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            A demo account is a practice account on a broker&apos;s trading platform: the prices move as the market
+            A demo account is a practice account on a broker&rsquo;s trading platform: the prices move as the market
             moves, and the orders are filled against pretend money. It is the place to learn the mechanics you will not
             find in a replay tool, such as how the order ticket works, which order types exist, and how the platform
             reports margin.
@@ -170,7 +170,7 @@ export const guide: Guide = {
           <ul>
             <li>
               <strong>Real fills.</strong> A simulator decides the price you get. The Player fills every order at the
-              day&apos;s published rate plus or minus half a spread that it assumes, and it says so. A live order is
+              day&rsquo;s published rate plus or minus half a spread that it assumes, and it says so. A live order is
               filled at whatever the market offers at that moment.
             </li>
             <li>
@@ -237,7 +237,7 @@ export const guide: Guide = {
             first day you play.
           </p>
           <p>
-            Its data is the European Central Bank&apos;s euro foreign exchange reference rates, which is one rate per
+            Its data is the European Central Bank&rsquo;s euro foreign exchange reference rates, which is one rate per
             pair per day. That makes it suited to practising decisions that play out over days and weeks, and unsuited
             to anything decided within a day. There are no intraday prices and no candlesticks, and a stop is checked
             once a day against the published rate. The rules are set out in full on{" "}

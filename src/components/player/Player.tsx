@@ -354,7 +354,9 @@ export function Player({ initial }: { initial: PlayerInitial }) {
             {/* Display */}
             <div className="mb-3 flex flex-wrap items-end justify-between gap-x-6 gap-y-1">
               <div>
-                <p className="wide text-[1.35rem] font-extrabold leading-none text-deck-text">{pair.label}</p>
+                <h2 translate="no" className="wide text-[1.35rem] font-extrabold leading-none text-deck-text">
+                  {pair.label}
+                </h2>
                 <p className="mt-1 text-[0.82rem] text-deck-muted">
                   {pairLongName(pair)} · {pair.source === "ecb" ? "ECB reference rate" : "calculated from ECB reference rates"}
                 </p>

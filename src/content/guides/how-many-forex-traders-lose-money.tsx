@@ -16,7 +16,7 @@ export const guide: Guide = {
   slug: "how-many-forex-traders-lose-money",
   title: "How many retail forex traders lose money",
   description:
-    "Regulators in the EU, France, the UK, the US and Australia have counted: between about two-thirds and nine-tenths of retail accounts lose. The figures and their sources.",
+    "Regulators in the EU, France, the UK, the US and Australia have counted: between two-thirds and nine-tenths of retail accounts lose. The figures and sources.",
   summary: "What six official counts found, from two-thirds of US accounts in a quarter to 89% of French clients over four years.",
   topic: "market",
   published: "2026-12-07",
@@ -32,7 +32,7 @@ export const guide: Guide = {
     <>The European regulator ESMA reported in 2018 that 74% to 89% of retail accounts lose money trading CFDs.</>,
     <>A French study of 14,799 active clients over four years found that more than 89% lost, with an average result of −€10,887 per client.</>,
     <>In the US, about one-third of customers at registered forex dealers made a profit in a quarter and two-thirds lost.</>,
-    <>The UK regulator found 82% of clients losing in 2016 and approximately 80% in 2022. Australia&apos;s found 68% in 2023-24.</>,
+    <>The UK regulator found 82% of clients losing in 2016 and approximately 80% in 2022. Australia&rsquo;s found 68% in 2023-24.</>,
     <>Providers in the EU and UK must print their own percentage in their risk warning, and US dealers must disclose theirs each quarter.</>,
   ],
   sections: [
@@ -42,7 +42,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            Six official counts, in the regulators&apos; own words. Most concern contracts for difference (CFDs), the
+            Six official counts, in the regulators&rsquo; own words. Most concern contracts for difference (CFDs), the
             product that the European and British leverage rules cover, currency pairs included. The US figure concerns
             registered forex dealers.
           </p>
@@ -59,7 +59,7 @@ export const guide: Guide = {
               <tbody>
                 <tr>
                   <th scope="row">ESMA, European Union, 2018</th>
-                  <td>Retail accounts trading CFDs, from national regulators&apos; analyses</td>
+                  <td>Retail accounts trading CFDs, from national regulators&rsquo; analyses</td>
                   <td className="num">74% to 89%</td>
                 </tr>
                 <tr>
@@ -93,31 +93,31 @@ export const guide: Guide = {
           <p>
             ESMA, announcing its limits on CFDs, said that{" "}
             <Ext href={sources.esma}>
-              &quot;74-89% of retail accounts typically lose money on their investments, with average losses per client
-              ranging from €1,600 to €29,000&quot;
+              &ldquo;74-89% of retail accounts typically lose money on their investments, with average losses per client
+              ranging from €1,600 to €29,000&rdquo;
             </Ext>
             . The range comes from studies by national regulators. One of them is the{" "}
-            <Ext href={sources.amf}>French AMF&apos;s study of October 2014</Ext>, which followed 14,799 active clients
-            for four years and found &quot;un taux de clients perdants de plus de 89%&quot;, a share of losing clients
+            <Ext href={sources.amf}>French AMF&rsquo;s study of October 2014</Ext>, which followed 14,799 active clients
+            for four years and found &ldquo;un taux de clients perdants de plus de 89%&rdquo;, a share of losing clients
             above 89%.
           </p>
           <p>
             In the UK the Financial Conduct Authority found in 2016 that{" "}
-            <Ext href={sources.fca2016}>&quot;82% of clients lost money on these products&quot;</Ext>, and wrote in
+            <Ext href={sources.fca2016}>&ldquo;82% of clients lost money on these products&rdquo;</Ext>, and wrote in
             December 2025 that{" "}
             <Ext href={sources.fca2025}>
-              &quot;in 2022, we found that approximately 80% of customers lose money when investing in CFDs&quot;
+              &ldquo;in 2022, we found that approximately 80% of customers lose money when investing in CFDs&rdquo;
             </Ext>
-            . The US Commodity Futures Trading Commission, summarising dealers&apos; disclosures from the second quarter
+            . The US Commodity Futures Trading Commission, summarising dealers&rsquo; disclosures from the second quarter
             of 2021 to the first quarter of 2022, said that{" "}
             <Ext href={sources.cftc}>
-              &quot;about one-third of customers at registered OTC forex dealers made a profit, while two-thirds lost
-              money&quot;
+              &ldquo;about one-third of customers at registered OTC forex dealers made a profit, while two-thirds lost
+              money&rdquo;
             </Ext>
-            . Australia&apos;s regulator reported for the 2023-24 financial year that{" "}
+            . Australia&rsquo;s regulator reported for the 2023-24 financial year that{" "}
             <Ext href={sources.asic}>
-              &quot;68% of retail clients lost money, with net losses of $458 million (including $73 million in
-              fees)&quot;
+              &ldquo;68% of retail clients lost money, with net losses of $458 million (including $73 million in
+              fees)&rdquo;
             </Ext>
             .
           </p>
@@ -159,10 +159,10 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            Three of the sources give amounts. ESMA cites average losses per client &quot;ranging from €1,600 to
-            €29,000&quot; across the national studies. The French study puts the average result at −€10,887 per client
-            over its four years, winners and losers together. ASIC reports net losses of &quot;$458 million&quot; for
-            retail clients in one financial year, of which &quot;$73 million&quot; was fees.
+            Three of the sources give amounts. ESMA cites average losses per client &ldquo;ranging from €1,600 to
+            €29,000&rdquo; across the national studies. The French study puts the average result at −€10,887 per client
+            over its four years, winners and losers together. ASIC reports net losses of &ldquo;$458 million&rdquo; for
+            retail clients in one financial year, of which &ldquo;$73 million&rdquo; was fees.
           </p>
           <p>
             The ASIC figure separates the two ways an account loses: the result of the trades, and the cost of making
@@ -179,14 +179,14 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            In the EU and the UK it is in the risk warning. ESMA&apos;s 2018 measures introduced a standardised warning
-            that includes the percentage of the provider&apos;s own retail accounts that lose money, which is why those
+            In the EU and the UK it is in the risk warning. ESMA&rsquo;s 2018 measures introduced a standardised warning
+            that includes the percentage of the provider&rsquo;s own retail accounts that lose money, which is why those
             firms state that percentage on their pages and in their advertisements.
           </p>
           <p>
             In the US, <Ext href={sources.cfr55}>17 CFR 5.5</Ext> requires a retail forex dealer to disclose,
-            &quot;for each of the most recent four calendar quarters&quot;, &quot;the percentage of such accounts that
-            were profitable during the quarter&quot;. The CFTC&apos;s two-thirds figure is a summary of those
+            &ldquo;for each of the most recent four calendar quarters&rdquo;, &ldquo;the percentage of such accounts that
+            were profitable during the quarter&rdquo;. The CFTC&rsquo;s two-thirds figure is a summary of those
             disclosures.
           </p>
         </>

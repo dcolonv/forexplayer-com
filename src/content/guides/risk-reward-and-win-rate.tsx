@@ -87,7 +87,7 @@ export const guide: Guide = {
       {fmtPct(breakevenWithCost(2, costExample.c) * 100, 2, false)}.
     </>,
     <>
-      A loss is not always 1R. In this site&apos;s data a stop on EUR/CHF placed the day before the Swiss franc floor
+      A loss is not always 1R. In this site&rsquo;s data a stop on EUR/CHF placed the day before the Swiss franc floor
       broke was filled at {fmtR(francTrade.r)}.
     </>,
   ],
@@ -225,7 +225,7 @@ export const guide: Guide = {
       body: (
         <>
           <p>
-            They raise it. A long trade in the Player is filled at the day&apos;s rate plus half the assumed spread on
+            They raise it. A long trade in the Player is filled at the day&rsquo;s rate plus half the assumed spread on
             the way in and at the rate less half the spread on the way out (a short trade is the mirror image), so each
             round trip costs one spread. Measured from the rate, a
             trade stopped at its level loses the stop distance plus the spread, and a trade closed at its target makes
@@ -259,7 +259,7 @@ export const guide: Guide = {
             </table>
           </div>
           <p>
-            The table uses a spread of {spreadPips} pip, the Player&apos;s default assumption for the major pairs. It is
+            The table uses a spread of {spreadPips} pip, the Player&rsquo;s default assumption for the major pairs. It is
             an assumption, not a quote: real spreads differ by broker and by hour. The pattern holds whatever the
             figure. The closer the stop, the larger the share of each trade that goes to costs, and the more often the
             trade has to win. Financing charges for holding a position overnight are a further cost that the Player
@@ -275,7 +275,7 @@ export const guide: Guide = {
         <>
           <p>
             Because a stop is an instruction to close at the next price available, and the next price can be far beyond
-            it. The Player knows one rate a day, so it checks stops once a day and closes the trade at that day&apos;s
+            it. The Player knows one rate a day, so it checks stops once a day and closes the trade at that day&rsquo;s
             published rate, never at the stop level.
           </p>
           <p>
@@ -283,7 +283,7 @@ export const guide: Guide = {
             rate of {rateText("EURCHF", "2015-01-14")}, with 1% at risk and a stop 100 pips away, which is{" "}
             {fmtNumber(francTrade.units)} units and {fmtMoney(francRisk)} at risk. The next day the Swiss National Bank
             announced that it was{" "}
-            <Ext href={sources.snb}>&quot;discontinuing the minimum exchange rate of CHF 1.20 per euro&quot;</Ext>, and
+            <Ext href={sources.snb}>&ldquo;discontinuing the minimum exchange rate of CHF 1.20 per euro&rdquo;</Ext>, and
             the reference rate was {rateText("EURCHF", "2015-01-15")}. The trade closes at that rate for{" "}
             {fmtMoney(francTrade.pnl)}, which is {fmtR(francTrade.r)}. One trade cost about as much as{" "}
             {Math.round(Math.abs(francTrade.r))} losses at the stop.
@@ -333,7 +333,7 @@ export const guide: Guide = {
             <Link href="/guides/drawdown-and-recovery">drawdown and recovery</Link>.
           </p>
           <p>
-            Regulators&apos; figures show that most retail accounts lose money. They are set out in{" "}
+            Regulators&rsquo; figures show that most retail accounts lose money. They are set out in{" "}
             <Link href="/guides/how-many-forex-traders-lose-money">how many retail forex traders lose money</Link>.
           </p>
         </>

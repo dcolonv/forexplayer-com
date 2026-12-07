@@ -18,6 +18,10 @@ import { largestDailyMoves, rangeStats, yearlyTable } from "@/lib/stats";
 const START = "2015-01-02";
 const ECB_RATES = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html";
 
+// The whole page depends on the slug, so there is no shared shell to show before it.
+// Every known slug is prerendered, and this tells Next.js that waiting for the page is intended.
+export const instant = false;
+
 export function generateStaticParams() {
   return pairs.map((pair) => ({ pair: pair.slug }));
 }
@@ -160,7 +164,7 @@ export default async function PairPage({ params }: PageProps<"/pairs/[pair]">) {
             <h2 id="by-year">{pair.label} year by year</h2>
             <p>
               The last rate of each year, the change over the year, the highest and lowest daily rate, and the average
-              size of a day&apos;s change in pips. One pip of {pair.label} is {pair.pip} {pair.quote}.
+              size of a day&rsquo;s change in pips. One pip of {pair.label} is {pair.pip} {pair.quote}.
             </p>
             <div className="table-wrap">
               <table>
@@ -206,7 +210,7 @@ export default async function PairPage({ params }: PageProps<"/pairs/[pair]">) {
             <h2 id="about-the-data">About these rates</h2>
             {pair.source === "ecb" ? (
               <p>
-                These are the <a href={ECB_RATES}>European Central Bank&apos;s euro foreign exchange reference rates</a>{" "}
+                These are the <a href={ECB_RATES}>European Central Bank&rsquo;s euro foreign exchange reference rates</a>{" "}
                 for the {quote}, one per working day from {fmtDate(all.first.date)} to {fmtDate(all.last.date)}.
               </p>
             ) : (
@@ -218,8 +222,8 @@ export default async function PairPage({ params }: PageProps<"/pairs/[pair]">) {
               </p>
             )}
             <p>
-              The ECB says its reference rates are &quot;published for information purposes only&quot; and that using
-              them for transactions &quot;is strongly discouraged&quot;. They are a fair record of where a currency
+              The ECB says its reference rates are &ldquo;published for information purposes only&rdquo; and that using
+              them for transactions &ldquo;is strongly discouraged&rdquo;. They are a fair record of where a currency
               stood each afternoon and nothing more: no bid and ask, no high and low within the day. In the Player a
               spread of {pair.spread} {pair.spread === 1 ? "pip" : "pips"} is assumed for {pair.label}, which you can
               change. <Link href="/methodology">How the Player works</Link> has the rest.

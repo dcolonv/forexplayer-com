@@ -13,6 +13,10 @@ import { articleSchema, breadcrumbSchema, graph, webApplicationSchema } from "@/
 import { pageMetadata } from "@/lib/seo";
 import { dailyMove } from "@/lib/stats";
 
+// The whole page depends on the slug, so there is no shared shell to show before it.
+// Every known slug is prerendered, and this tells Next.js that waiting for the page is intended.
+export const instant = false;
+
 export function generateStaticParams() {
   return scenarios.map((scenario) => ({ slug: scenario.slug }));
 }
@@ -22,7 +26,7 @@ export async function generateMetadata({ params }: PageProps<"/scenarios/[slug]"
   const scenario = scenarioBySlug(slug);
   if (!scenario) return {};
   return pageMetadata({
-    title: scenario.title,
+    title: scenario.metaTitle ?? scenario.title,
     description: scenario.description,
     path: scenarioPath(scenario),
     article: { published: scenario.published, modified: scenario.updated },
@@ -95,7 +99,7 @@ export default async function ScenarioPage({ params }: PageProps<"/scenarios/[sl
                       <th scope="col" className="num">
                         Change on the day
                       </th>
-                      <th scope="col">What happened</th>
+                      <th scope="col" className="min-w-[17rem]">What happened</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -123,7 +127,7 @@ export default async function ScenarioPage({ params }: PageProps<"/scenarios/[sl
               <p>
                 A replay is practice at making decisions, not evidence that a method earns money. Most retail accounts that
                 trade leveraged currency products lose, and{" "}
-                <Link href="/guides/how-many-forex-traders-lose-money">the regulators&apos; figures are here</Link>.
+                <Link href="/guides/how-many-forex-traders-lose-money">the regulators&rsquo; figures are here</Link>.
               </p>
             </div>
             <Sources items={scenario.sources} />

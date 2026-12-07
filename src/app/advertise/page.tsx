@@ -29,14 +29,14 @@ export default function AdvertisePage() {
         {site.name} is a free replay simulator with {pairs.length} pair histories, {scenarios.length} scenarios, four
         calculators and {guides.length} guides. Its readers are people learning how currency trading works and people
         practising position sizing and risk. The site launched in December 2026 and does not publish traffic figures
-        yet. Figures from the site&apos;s analytics are available on request.
+        yet. Figures from the site&rsquo;s analytics are available on request.
       </p>
 
       <h2 id="placements">What is offered</h2>
       <ul>
         <li>
           <strong>Supported by.</strong> One line directly beneath the Player on the home, pair and scenario pages:
-          &quot;Supported by&quot;, your name as a link, and a sentence of your own. One sponsor at a time.
+          &ldquo;Supported by&rdquo;, your name as a link, and a sentence of your own. One sponsor at a time.
         </li>
         <li>
           <strong>A sponsored guide.</strong> A guide on a subject you propose that is useful to readers of this site,

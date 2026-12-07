@@ -32,6 +32,8 @@ export type Scenario = {
   slug: string;
   /** The h1 and the <title>. */
   title: string;
+  /** A shorter <title> for search results, when the h1 is too long for one (55 characters at most). */
+  metaTitle?: string;
   /** Short name for cards and lists. */
   short: string;
   description: string;
@@ -98,6 +100,7 @@ const snb2011 =
 export const scenarios: Scenario[] = [
   {
     slug: "swiss-franc-2015",
+    metaTitle: "Swiss franc floor breaks: replay EUR/CHF, January 2015",
     title: "The day the Swiss franc floor broke: replay EUR/CHF, January 2015",
     short: "The Swiss franc floor breaks",
     description:
@@ -111,7 +114,7 @@ export const scenarios: Scenario[] = [
     lead: (
       <>
         On 15 January 2015 the Swiss National Bank ended the minimum rate of 1.20 francs per euro that it had held since
-        September 2011. The European Central Bank&apos;s reference rate for EUR/CHF was {rateText("EURCHF", "2015-01-14")}{" "}
+        September 2011. The European Central Bank&rsquo;s reference rate for EUR/CHF was {rateText("EURCHF", "2015-01-14")}{" "}
         on 14 January and {rateText("EURCHF", "2015-01-15")} the next day, a fall of{" "}
         {changeText("EURCHF", "2015-01-14", "2015-01-15", { abs: true })}.
       </>
@@ -129,10 +132,10 @@ export const scenarios: Scenario[] = [
         <p>
           The floor was announced on 6 September 2011. The Swiss National Bank said that{" "}
           <Ext href={snb2011}>
-            &quot;with immediate effect, it will no longer tolerate a EUR/CHF exchange rate below the minimum rate of CHF
-            1.20&quot;
+            &ldquo;with immediate effect, it will no longer tolerate a EUR/CHF exchange rate below the minimum rate of CHF
+            1.20&rdquo;
           </Ext>{" "}
-          and that it was &quot;prepared to buy foreign currency in unlimited quantities&quot;. The reference rate went
+          and that it was &ldquo;prepared to buy foreign currency in unlimited quantities&rdquo;. The reference rate went
           from {rateText("EURCHF", "2011-09-05")} on 5 September to {rateText("EURCHF", "2011-09-06")} on 6 September.
         </p>
         <p>
@@ -144,9 +147,9 @@ export const scenarios: Scenario[] = [
         </p>
         <p>
           On 15 January 2015 the bank announced that it was{" "}
-          <Ext href={snb2015}>&quot;discontinuing the minimum exchange rate of CHF 1.20 per euro&quot;</Ext> and lowering
-          the interest rate on sight deposits &quot;by 0.5 percentage points, to −0.75%&quot;. That day&apos;s reference
-          rate was {rateText("EURCHF", "2015-01-15")}. The next day&apos;s was {rateText("EURCHF", "2015-01-16")}, and
+          <Ext href={snb2015}>&ldquo;discontinuing the minimum exchange rate of CHF 1.20 per euro&rdquo;</Ext> and lowering
+          the interest rate on sight deposits &ldquo;by 0.5 percentage points, to −0.75%&rdquo;. That day&rsquo;s reference
+          rate was {rateText("EURCHF", "2015-01-15")}. The next day&rsquo;s was {rateText("EURCHF", "2015-01-16")}, and
           the lowest of the following weeks was {fmtRate(francAfter.low.rate, 4)} on {fmtDate(francAfter.low.date)}.
         </p>
         <p>
@@ -186,6 +189,7 @@ export const scenarios: Scenario[] = [
   },
   {
     slug: "brexit-vote-2016",
+    metaTitle: "Pound after the Brexit vote: replay GBP/USD, June 2016",
     title: "The pound after the Brexit vote: replay GBP/USD, June 2016",
     short: "The pound after the Brexit vote",
     description:
@@ -199,7 +203,7 @@ export const scenarios: Scenario[] = [
     lead: (
       <>
         The United Kingdom voted to leave the European Union on 23 June 2016. GBP/USD, calculated from the European
-        Central Bank&apos;s reference rates, was {rateText("GBPUSD", "2016-06-23")} on the day of the vote and{" "}
+        Central Bank&rsquo;s reference rates, was {rateText("GBPUSD", "2016-06-23")} on the day of the vote and{" "}
         {rateText("GBPUSD", "2016-06-24")} the day after, a fall of {dayMoveText("GBPUSD", "2016-06-24", { abs: true })}
         {isLargestDailyMove("GBPUSD", "2016-06-24") ? ". It is the largest one-day move in this pair since the data begins in 1999." : "."}
       </>
@@ -226,7 +230,7 @@ export const scenarios: Scenario[] = [
           The next published rate, on 24 June, was {rateText("GBPUSD", "2016-06-24")}. That morning the Governor of the
           Bank of England said the Bank{" "}
           <Ext href="https://www.bankofengland.co.uk/news/2016/june/statement-from-the-governor-of-the-boe-following-the-eu-referendum-result">
-            &quot;stands ready to provide more than £250bn of additional funds through its normal facilities&quot;
+            &ldquo;stands ready to provide more than £250bn of additional funds through its normal facilities&rdquo;
           </Ext>
           .
         </p>
@@ -280,7 +284,7 @@ export const scenarios: Scenario[] = [
     updated: "2026-12-07",
     lead: (
       <>
-        In 2022 the euro fell below one US dollar for the first time in twenty years. The European Central Bank&apos;s
+        In 2022 the euro fell below one US dollar for the first time in twenty years. The European Central Bank&rsquo;s
         reference rate was {rateText("EURUSD", "2022-05-02")} at the start of May
         {parityDays ? `, was first set below 1.0000 on ${fmtDate(parityDays.first.date)}` : ""} and reached{" "}
         {fmtRate(parityYear.low.rate, 4)} on {fmtDate(parityYear.low.date)}.
@@ -301,7 +305,7 @@ export const scenarios: Scenario[] = [
         <p>
           On 12 July 2022{" "}
           <Ext href="https://www.aljazeera.com/economy/2022/7/12/euro-hits-us-dollar-parity-for-first-time-in-20-years">
-            &quot;the euro was at a low of $1, its weakest in more than 20 years&quot;
+            &ldquo;the euro was at a low of $1, its weakest in more than 20 years&rdquo;
           </Ext>
           . The reference rate for that day, set once in the afternoon, was {rateText("EURUSD", "2022-07-12")}, and the
           lowest reference rate of July was {rateText("EURUSD", "2022-07-14")} on 14 July.
@@ -309,15 +313,15 @@ export const scenarios: Scenario[] = [
         <p>
           The two central banks were moving at different speeds. The Federal Reserve raised its target range{" "}
           <Ext href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm">
-            &quot;to 1‑1/2 to 1-3/4 percent&quot;
+            &ldquo;to 1‑1/2 to 1-3/4 percent&rdquo;
           </Ext>{" "}
           on 15 June and{" "}
           <Ext href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm">
-            &quot;to 2-1/4 to 2-1/2 percent&quot;
+            &ldquo;to 2-1/4 to 2-1/2 percent&rdquo;
           </Ext>{" "}
           on 27 July. In between, on 21 July, the ECB{" "}
           <Ext href="https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.en.html">
-            &quot;decided to raise the three key ECB interest rates by 50 basis points&quot;
+            &ldquo;decided to raise the three key ECB interest rates by 50 basis points&rdquo;
           </Ext>
           , its first increase since{" "}
           <Ext href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html">
@@ -370,6 +374,7 @@ export const scenarios: Scenario[] = [
   },
   {
     slug: "yen-carry-unwind-2024",
+    metaTitle: "Yen carry trade unwinds: replay USD/JPY, summer 2024",
     title: "The yen carry trade unwinds: replay USD/JPY, summer 2024",
     short: "The yen carry trade unwinds",
     description:
@@ -382,7 +387,7 @@ export const scenarios: Scenario[] = [
     updated: "2026-12-07",
     lead: (
       <>
-        USD/JPY, calculated from the European Central Bank&apos;s reference rates, peaked at{" "}
+        USD/JPY, calculated from the European Central Bank&rsquo;s reference rates, peaked at{" "}
         {fmtRate(yenSession.high.rate, 2)} on {fmtDate(yenSession.high.date)}. On 5 August it was{" "}
         {rateText("USDJPY", "2024-08-05")}, {changeText("USDJPY", yenSession.high.date, "2024-08-05", { abs: true })}{" "}
         lower, after Japan sold dollars for yen and the Bank of Japan raised its policy rate.
@@ -403,12 +408,12 @@ export const scenarios: Scenario[] = [
           A carry trade borrows a currency with a low interest rate to hold one with a higher rate. The Bank for
           International Settlements titled its account of these weeks{" "}
           <Ext href="https://www.bis.org/publ/bisbull90.htm">
-            &quot;The market turbulence and carry trade unwind of August 2024&quot;
+            &ldquo;The market turbulence and carry trade unwind of August 2024&rdquo;
           </Ext>
           .
         </p>
         <p>
-          Japan&apos;s Ministry of Finance reports that it{" "}
+          Japan&rsquo;s Ministry of Finance reports that it{" "}
           <Ext href="https://www.mof.go.jp/english/policy/international_policy/reference/feio/quarter/2024_3Qe.html">
             sold US dollars and bought yen
           </Ext>{" "}
@@ -419,7 +424,7 @@ export const scenarios: Scenario[] = [
         <p>
           On 31 July the Bank of Japan decided to{" "}
           <Ext href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2024/k240731a.pdf">
-            &quot;encourage the uncollateralized overnight call rate to remain at around 0.25 percent&quot;
+            &ldquo;encourage the uncollateralized overnight call rate to remain at around 0.25 percent&rdquo;
           </Ext>
           . The rate that day was {rateText("USDJPY", "2024-07-31")}, {dayMoveText("USDJPY", "2024-07-31", { abs: true })}{" "}
           below the day before.
@@ -427,7 +432,7 @@ export const scenarios: Scenario[] = [
         <p>
           On Monday 5 August the Nikkei 225 fell 12.4%,{" "}
           <Ext href="https://www.cnbc.com/2024/08/05/asia-markets.html">
-            &quot;the worst day for the index since the &apos;Black Monday&apos; of 1987&quot;
+            &ldquo;the worst day for the index since the &rsquo;Black Monday&rsquo; of 1987&rdquo;
           </Ext>
           . USD/JPY was {rateText("USDJPY", "2024-08-05")}, down {dayMoveText("USDJPY", "2024-08-05", { abs: true })} on
           the day, and {rateText("USDJPY", "2024-08-06")} the day after. The lowest rate of the session came later, at{" "}
@@ -447,8 +452,8 @@ export const scenarios: Scenario[] = [
         <p>
           Nobody knew on 11 July which of the two it would be. What the replay can show is how each plan behaves once the
           move starts: the short reaches its target at a rate beyond the level, so it earns more than 2R, and
-          the long is stopped at a rate beyond its stop, so it loses more than 1R. Both come from the Player&apos;s rule
-          of closing at the day&apos;s published rate. <Link href="/methodology">How the Player works</Link>.
+          the long is stopped at a rate beyond its stop, so it loses more than 1R. Both come from the Player&rsquo;s rule
+          of closing at the day&rsquo;s published rate. <Link href="/methodology">How the Player works</Link>.
         </p>
       </>
     ),
@@ -470,6 +475,7 @@ export const scenarios: Scenario[] = [
   },
   {
     slug: "financial-crisis-2008",
+    metaTitle: "The 2008 financial crisis: replay EUR/USD day by day",
     title: "The 2008 financial crisis: replay EUR/USD from its July high",
     short: "The 2008 financial crisis",
     description:
@@ -511,20 +517,20 @@ export const scenarios: Scenario[] = [
         <p>
           On 8 October{" "}
           <Ext href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20081008a.htm">
-            &quot;the Bank of Canada, the Bank of England, the European Central Bank, the Federal Reserve, Sveriges
-            Riksbank, and the Swiss National Bank&quot;
+            &ldquo;the Bank of Canada, the Bank of England, the European Central Bank, the Federal Reserve, Sveriges
+            Riksbank, and the Swiss National Bank&rdquo;
           </Ext>{" "}
           announced reductions in policy interest rates on the same day. The Federal Reserve cut its target by 50 basis
-          points to 1.5%, and the ECB&apos;s main rate was{" "}
+          points to 1.5%, and the ECB&rsquo;s main rate was{" "}
           <Ext href="https://www.ecb.europa.eu/press/pr/date/2008/html/pr081008.en.html">
-            &quot;reduced by 50 basis points to 3.75%&quot;
+            &ldquo;reduced by 50 basis points to 3.75%&rdquo;
           </Ext>
           . The euro kept falling, to {fmtRate(crisis.low.rate, 4)} on {fmtDate(crisis.low.date)}.
         </p>
         <p>
           On 16 December the Federal Open Market Committee{" "}
           <Ext href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm">
-            &quot;decided today to establish a target range for the federal funds rate of 0 to 1/4 percent&quot;
+            &ldquo;decided today to establish a target range for the federal funds rate of 0 to 1/4 percent&rdquo;
           </Ext>
           . The next two reference rates were {dayMoveText("EURUSD", "2008-12-17", { abs: true })} and{" "}
           {dayMoveText("EURUSD", "2008-12-18", { abs: true })} higher than the day before, and the one after that was{" "}
@@ -541,7 +547,7 @@ export const scenarios: Scenario[] = [
           was {fmtNumber(stormPips, 0)} pips.
         </p>
         <p>
-          A stop distance that suited July was inside a normal day&apos;s movement by October. The Player&apos;s
+          A stop distance that suited July was inside a normal day&rsquo;s movement by October. The Player&rsquo;s
           suggested stop, which is twice the average daily change of the previous 20 days, is {stopJuly2008} pips on 1
           July 2008 and {stopOct2008} pips on {fmtDate(crisis.low.date)}. Because position size is worked out from the
           stop, the wider stop means a smaller position for the same risk.{" "}
@@ -567,10 +573,11 @@ export const scenarios: Scenario[] = [
   },
   {
     slug: "euro-low-2000",
+    metaTitle: "The euro's low in 2000: replay EUR/USD day by day",
     title: "The euro's low in 2000: replay EUR/USD and the central bank interventions",
     short: "The euro's low in 2000",
     description:
-      "Replay EUR/USD from August 2000: the joint intervention of 22 September, the euro's lowest reference rate on 26 October, and the ECB's interventions in November.",
+      "Replay EUR/USD from August 2000: the joint intervention of 22 September, the euro's lowest reference rate on 26 October, and the ECB's November interventions.",
     summary: `Central banks buy euros together on 22 September 2000. The reference rate jumps ${dayMoveText("EURUSD", "2000-09-22", { abs: true, decimals: 1 })} in a day, then falls further.`,
     pairId: "EURUSD",
     start: "2000-08-01",
@@ -579,7 +586,7 @@ export const scenarios: Scenario[] = [
     updated: "2026-12-07",
     lead: (
       <>
-        The euro&apos;s first reference rate, on 4 January 1999, was {rateText("EURUSD", "1999-01-04")} US dollars. On 26
+        The euro&rsquo;s first reference rate, on 4 January 1999, was {rateText("EURUSD", "1999-01-04")} US dollars. On 26
         October 2000 it was {rateText("EURUSD", "2000-10-26")}
         {isLowestRate("EURUSD", "2000-10-26") ? ", the lowest in the data" : ""}:{" "}
         {changeText("EURUSD", "1999-01-04", "2000-10-26", { abs: true })} lower. A month earlier the European Central
@@ -600,11 +607,11 @@ export const scenarios: Scenario[] = [
         <p>
           On 22 September 2000 the ECB announced that{" "}
           <Ext href="https://www.ecb.europa.eu/press/pr/date/2000/html/pr000922.en.html">
-            &quot;on the initiative of the European Central Bank, the monetary authorities of the United States and Japan
-            joined with the European Central Bank in concerted intervention in exchange markets&quot;
+            &ldquo;on the initiative of the European Central Bank, the monetary authorities of the United States and Japan
+            joined with the European Central Bank in concerted intervention in exchange markets&rdquo;
           </Ext>
-          . The <Ext href="https://www.ecb.europa.eu/pub/pdf/annrep/ar2000en.pdf">ECB&apos;s Annual Report for 2000</Ext>{" "}
-          adds that Canada and the United Kingdom took part and that it was the ECB&apos;s first intervention since the
+          . The <Ext href="https://www.ecb.europa.eu/pub/pdf/annrep/ar2000en.pdf">ECB&rsquo;s Annual Report for 2000</Ext>{" "}
+          adds that Canada and the United Kingdom took part and that it was the ECB&rsquo;s first intervention since the
           euro was introduced.
         </p>
         <p>
@@ -617,7 +624,7 @@ export const scenarios: Scenario[] = [
         <p>
           On 3 November the bank said{" "}
           <Ext href="https://www.ecb.europa.eu/press/pr/date/2000/html/pr001103.en.html">
-            &quot;The ECB has intervened today in the foreign exchange market&quot;
+            &ldquo;The ECB has intervened today in the foreign exchange market&rdquo;
           </Ext>
           , and the Annual Report records further interventions on 6 and 9 November. The reference rates on those three
           days were {rateText("EURUSD", "2000-11-03")}, {rateText("EURUSD", "2000-11-06")} and{" "}
@@ -666,7 +673,7 @@ export const scenarios: Scenario[] = [
     updated: "2026-12-07",
     lead: (
       <>
-        AUD/USD, calculated from the European Central Bank&apos;s reference rates, was {rateText("AUDUSD", "2020-02-03")}{" "}
+        AUD/USD, calculated from the European Central Bank&rsquo;s reference rates, was {rateText("AUDUSD", "2020-02-03")}{" "}
         at the start of February 2020 and {rateText("AUDUSD", "2020-03-19")} on 19 March,{" "}
         {changeText("AUDUSD", "2020-02-03", "2020-03-19", { abs: true })} lower
         {audLowBefore ? ` and the lowest since ${fmtDate(audLowBefore.date)}` : ""}. That day the Federal Reserve opened
@@ -686,7 +693,7 @@ export const scenarios: Scenario[] = [
         <p>
           On 11 March 2020 the Director-General of the World Health Organization said that{" "}
           <Ext href="https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020">
-            &quot;COVID-19 can be characterized as a pandemic&quot;
+            &ldquo;COVID-19 can be characterized as a pandemic&rdquo;
           </Ext>
           . AUD/USD was {rateText("AUDUSD", "2020-03-11")} that day.
         </p>
@@ -702,8 +709,8 @@ export const scenarios: Scenario[] = [
             established temporary swap lines
           </Ext>{" "}
           with nine more central banks, including the Reserve Bank of Australia, for up to $60 billion or $30 billion
-          each. Its statement says the facilities &quot;are designed to help lessen strains in global U.S. dollar funding
-          markets&quot;. The same pressure showed in other pairs: EUR/USD fell{" "}
+          each. Its statement says the facilities &ldquo;are designed to help lessen strains in global U.S. dollar funding
+          markets&rdquo;. The same pressure showed in other pairs: EUR/USD fell{" "}
           {changeText("EURUSD", "2020-03-09", "2020-03-20", { abs: true })} between 9 and 20 March.
         </p>
         <p>
@@ -721,7 +728,7 @@ export const scenarios: Scenario[] = [
           who was stopped out on the way down and did not return missed the recovery.
         </p>
         <p>
-          The report&apos;s &quot;time in the market&quot; and &quot;largest drawdown&quot; lines are the ones to read
+          The report&rsquo;s &ldquo;time in the market&rdquo; and &ldquo;largest drawdown&rdquo; lines are the ones to read
           after this session. <Link href="/guides/drawdown-and-recovery">Drawdown and recovery</Link> explains why a loss
           of a given size needs a larger gain to undo.
         </p>
@@ -744,10 +751,11 @@ export const scenarios: Scenario[] = [
   },
   {
     slug: "pound-mini-budget-2022",
+    metaTitle: "Pound and the mini-budget: replay GBP/USD, autumn 2022",
     title: "The pound and the mini-budget: replay GBP/USD, September 2022",
     short: "The pound and the mini-budget",
     description:
-      "Replay GBP/USD from August 2022 through the Growth Plan of 23 September and the Bank of England's gilt purchases. Daily rates, the low, and what daily data misses.",
+      "Replay GBP/USD from August 2022 through the Growth Plan of 23 September and the Bank of England's gilt purchases, and see what daily data misses.",
     summary: `The UK's Growth Plan of 23 September 2022, and the pound's fall to ${rateText("GBPUSD", "2022-09-28")} dollars five days later.`,
     pairId: "GBPUSD",
     start: "2022-08-01",
@@ -757,7 +765,7 @@ export const scenarios: Scenario[] = [
     lead: (
       <>
         On 23 September 2022 the UK government announced its Growth Plan. GBP/USD, calculated from the European Central
-        Bank&apos;s reference rates, went from {rateText("GBPUSD", "2022-09-22")} the day before to{" "}
+        Bank&rsquo;s reference rates, went from {rateText("GBPUSD", "2022-09-22")} the day before to{" "}
         {rateText("GBPUSD", "2022-09-28")} on 28 September
         {isLowestRate("GBPUSD", "2022-09-28") ? ", the lowest daily rate for the pair in the data" : ""}.
       </>
@@ -780,18 +788,18 @@ export const scenarios: Scenario[] = [
         <p>
           When trading reopened on Monday 26 September, Reuters reported that sterling fell{" "}
           <Ext href="https://finance.yahoo.com/news/forex-sterling-crumbles-record-low-055245681.html">
-            &quot;as much as 4.9% to an all-time nadir of $1.0327&quot;
+            &ldquo;as much as 4.9% to an all-time nadir of $1.0327&rdquo;
           </Ext>
-          . The rate calculated from that afternoon&apos;s reference rates was {rateText("GBPUSD", "2022-09-26")}. The
+          . The rate calculated from that afternoon&rsquo;s reference rates was {rateText("GBPUSD", "2022-09-26")}. The
           record low happened hours earlier and does not appear in daily data at all.
         </p>
         <p>
           On 28 September the Bank of England announced that{" "}
           <Ext href="https://www.bankofengland.co.uk/news/2022/september/bank-of-england-announces-gilt-market-operation">
-            &quot;the Bank will carry out temporary purchases of long-dated UK government bonds from 28 September&quot;
+            &ldquo;the Bank will carry out temporary purchases of long-dated UK government bonds from 28 September&rdquo;
           </Ext>
-          . That day&apos;s rate, {rateText("GBPUSD", "2022-09-28")}, was the low of the session, and the next
-          day&apos;s was {rateText("GBPUSD", "2022-09-29")}.
+          . That day&rsquo;s rate, {rateText("GBPUSD", "2022-09-28")}, was the low of the session, and the next
+          day&rsquo;s was {rateText("GBPUSD", "2022-09-29")}.
           {poundBack ? ` The rate was back above its level of 22 September on ${fmtDate(poundBack.date)}.` : ""} The year
           ended at {rateText("GBPUSD", "2022-12-30")}.
         </p>
@@ -802,7 +810,7 @@ export const scenarios: Scenario[] = [
         <p>
           This episode marks the limit of a daily simulator. The lowest price of the week was reached and left between
           two reference rates, so a session played here never sees it. A position held through 26 September is valued at{" "}
-          {rateText("GBPUSD", "2022-09-26")}, not at $1.0327, and a long position&apos;s stop placed between those two
+          {rateText("GBPUSD", "2022-09-26")}, not at $1.0327, and a long position&rsquo;s stop placed between those two
           levels is not triggered in the Player, although the market traded through it.
         </p>
         <p>

@@ -9,7 +9,7 @@ const description =
   "Enter a stop, a target and a win rate to get the reward-to-risk ratio, the win rate needed to break even and the average result per trade in R.";
 
 export const metadata = pageMetadata({
-  title: "Risk-reward calculator: breakeven win rate and expectancy",
+  title: "Risk-reward calculator: breakeven win rate, expectancy",
   description,
   path: "/calculators/risk-reward",
 });
@@ -42,7 +42,7 @@ export default function Page() {
           <p>
             The arithmetic says which combinations of win rate and ratio make money. It cannot say what your win rate
             will be. <Link href="/guides/risk-reward-and-win-rate">Risk-reward and win rate</Link> has the full breakeven
-            table, and the <Link href="/">Player&apos;s</Link> report shows the ratio and win rate of your own sessions.
+            table, and the <Link href="/">Player&rsquo;s</Link> report shows the ratio and win rate of your own sessions.
           </p>
         </>
       }

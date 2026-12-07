@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Forex Player
 
-## Getting Started
+A free forex replay simulator: play back real daily exchange rates one day at a time, place paper trades sized by risk, and read a report of how the decisions held up. No account, nothing to install.
 
-First, run the development server:
+Site: https://forexplayer.com
+
+## What is in it
+
+- **The Player.** Replay of 14 currency pairs on the European Central Bank's euro reference rates, from 4 January 1999 onwards. Risk-based position sizing, leverage and margin close-out, a stop and an optional target, a session report with expectancy, drawdown and an equity curve, and a link that reloads the same days.
+- **Scenarios.** Eight episodes from currency history (the Swiss franc in 2015, the Brexit vote, the euro at parity and others), each loaded in the Player and written up from primary sources.
+- **Pair histories.** One page per pair: largest daily moves, a year-by-year table and the Player.
+- **Calculators.** Position size, pip value, margin and risk-reward, each with its formula and worked examples.
+- **Guides.** Eleven guides on practising, risk and the market, with sources.
+- **Trust pages.** How the Player works, about, editorial policy, disclosure, privacy, terms, contact.
+
+## Stack
+
+Next.js 16 (App Router, Cache Components), React 19, TypeScript, Tailwind CSS 4, Vitest. Every page is prerendered; the Player and the calculators run in the browser. Hosted on Vercel.
+
+## Commands
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev            # development server
+pnpm lint           # ESLint
+pnpm test           # unit tests for the engine, the calculators and the data
+pnpm build          # production build
+pnpm data:update    # download the ECB file again and regenerate every pair
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Layout
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Path | What it holds |
+|---|---|
+| `src/site.config.ts` | Name, address, contact mailbox and every revenue setting |
+| `src/lib/engine.ts`, `src/lib/calc.ts` | The simulation rules and the calculators' arithmetic, with tests |
+| `src/components/player/` | The Player |
+| `src/content/guides/` | The guides and their registry |
+| `src/data/` | Pairs, scenarios, the page list, affiliate and crawler registries |
+| `scripts/build-data.mjs` | Turns the ECB's file into the per-pair files in `public/data/rates/` |
+| `docs/` | The idea, the spec, the plan, research notes, and the monetization and launch notes |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`CLAUDE.md` has the conventions for working on the project, including the rule that no rate or result is typed into prose by hand.
 
-## Learn More
+## Data
 
-To learn more about Next.js, take a look at the following resources:
+Exchange rates are the [euro foreign exchange reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) published by the European Central Bank, which allows reuse with attribution. Rates for pairs without the euro are calculated from two reference rates. They are published for information and are not tradable prices.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Fonts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`src/assets/fonts/` holds Archivo and IBM Plex Mono, used to draw the share image, with their SIL Open Font Licences alongside.
 
-## Deploy on Vercel
+## Not advice
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Forex Player is an educational simulator. Nothing in it is investment advice, and results in a simulator say nothing about results with real money.

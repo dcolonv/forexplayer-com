@@ -12,7 +12,9 @@ export function Wordmark() {
   return (
     <span className="inline-flex items-center gap-2.5">
       <PlayMark />
-      <span className="wide text-[1.02rem] font-extrabold leading-none text-ink">Forex Player</span>
+      <span translate="no" className="wide text-[1.02rem] font-extrabold leading-none text-ink">
+        Forex Player
+      </span>
     </span>
   );
 }

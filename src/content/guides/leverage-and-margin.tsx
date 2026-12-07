@@ -39,6 +39,7 @@ const sources = {
 
 export const guide: Guide = {
   slug: "leverage-and-margin",
+  metaTitle: "Leverage and margin: the limits and the close-out",
   title: "Leverage and margin: what the limits are and what a close-out is",
   description:
     "Retail forex leverage is capped at 30:1 on major pairs in the EU and UK and 50:1 in the US. How margin works, and why a close-out does not cap a loss.",
@@ -55,7 +56,7 @@ export const guide: Guide = {
     </>
   ),
   keyPoints: [
-    <>Margin is the position&apos;s value divided by the leverage: at 30:1 it is 3.33% of the position, at 50:1 it is 2%.</>,
+    <>Margin is the position&rsquo;s value divided by the leverage: at 30:1 it is 3.33% of the position, at 50:1 it is 2%.</>,
     <>
       EU measures agreed in 2018 set 30:1 for major currency pairs and 20:1 for the rest, with a close-out at 50% of
       required margin and negative balance protection. The UK rule in force since 1 August 2019 has the same close-out
@@ -63,7 +64,7 @@ export const guide: Guide = {
     </>,
     <>The US rule asks for a deposit of 2% on major pairs and 5% on others, which is 50:1 and 20:1.</>,
     <>
-      On 15 January 2015 the euro&apos;s reference rate against the Swiss franc was {changeText("EURCHF", "2015-01-14", "2015-01-15", { abs: true })}{" "}
+      On 15 January 2015 the euro&rsquo;s reference rate against the Swiss franc was {changeText("EURCHF", "2015-01-14", "2015-01-15", { abs: true })}{" "}
       lower than the day before. A close-out works at the next available price, so it could not stop a loss of that size.
     </>,
     <>Leverage decides the largest position you could open. What a trade can cost is decided by its size and its stop.</>,
@@ -156,29 +157,29 @@ export const guide: Guide = {
             In 2018 the European Securities and Markets Authority agreed limits for contracts for difference (CFDs) sold
             to retail clients:{" "}
             <Ext href={sources.esma2018}>
-              &quot;30:1 for major currency pairs; 20:1 for non-major currency pairs, gold and major indices&quot;
+              &ldquo;30:1 for major currency pairs; 20:1 for non-major currency pairs, gold and major indices&rdquo;
             </Ext>
-            . The same decision brought a margin close-out rule &quot;at 50% of minimum required margin&quot;, negative
-            balance protection for each account, and a standard risk warning that states the share of the provider&apos;s
+            . The same decision brought a margin close-out rule &ldquo;at 50% of minimum required margin&rdquo;, negative
+            balance protection for each account, and a standard risk warning that states the share of the provider&rsquo;s
             retail accounts that lose money. The measures{" "}
             <Ext href={sources.esmaStart}>applied to CFDs from 1 August 2018</Ext>. They were temporary, and ESMA{" "}
             <Ext href={sources.esmaEnd}>stopped renewing them on 31 July 2019</Ext> because most national regulators had
-            by then adopted permanent measures &quot;at least as stringent as ESMA&apos;s&quot;. The limits a trader meets
+            by then adopted permanent measures &ldquo;at least as stringent as ESMA&rsquo;s&rdquo;. The limits a trader meets
             in an EU country today are those national rules.
           </p>
           <h3>United Kingdom</h3>
           <p>
             The Financial Conduct Authority made its own rules permanent in{" "}
             <Ext href={sources.fca}>policy statement PS19/18</Ext>, in force for CFDs from 1 August 2019. Firms must
-            &quot;limit leverage to between 30:1 and 2:1&quot;, must close out a customer&apos;s position &quot;when
-            their funds fall to 50% of the margin needed to maintain their open positions&quot;, and must &quot;guarantee
-            a client cannot lose more than the total funds in their trading account&quot;.
+            &ldquo;limit leverage to between 30:1 and 2:1&rdquo;, must close out a customer&rsquo;s position &ldquo;when
+            their funds fall to 50% of the margin needed to maintain their open positions&rdquo;, and must &ldquo;guarantee
+            a client cannot lose more than the total funds in their trading account&rdquo;.
           </p>
           <h3>United States</h3>
           <p>
-            The Commodity Futures Trading Commission&apos;s rule on retail forex,{" "}
-            <Ext href={sources.cfr59}>17 CFR 5.9</Ext>, sets a security deposit of &quot;2% of the notional value of the
-            retail forex transaction for major currency pairs and 5%&quot; for all other pairs. By arithmetic that is
+            The Commodity Futures Trading Commission&rsquo;s rule on retail forex,{" "}
+            <Ext href={sources.cfr59}>17 CFR 5.9</Ext>, sets a security deposit of &ldquo;2% of the notional value of the
+            retail forex transaction for major currency pairs and 5%&rdquo; for all other pairs. By arithmetic that is
             50:1 and 20:1. The <Ext href={sources.nfa}>National Futures Association</Ext> names the currencies that
             qualify for 2%: the British pound, the Swiss franc, the Canadian dollar, the Japanese yen, the euro, the
             Australian dollar, the New Zealand dollar, the Swedish krona, the Norwegian krone and the Danish krone.
@@ -197,7 +198,7 @@ export const guide: Guide = {
         <>
           <p>
             A close-out is the provider closing your positions because the account no longer covers enough of their
-            margin. Under the EU measures and the UK rule the trigger is the same: the account&apos;s equity, which is
+            margin. Under the EU measures and the UK rule the trigger is the same: the account&rsquo;s equity, which is
             the balance plus or minus the result of open positions, falls to 50% of the margin those positions need.
           </p>
           <p>
@@ -213,8 +214,8 @@ export const guide: Guide = {
             half the margin is one sixtieth of the position.
           </p>
           <p>
-            Providers also use the phrase &quot;margin call&quot; for a warning sent before this point. The level at
-            which a warning is sent is the provider&apos;s own choice and differs from one to the next, so read the
+            Providers also use the phrase &ldquo;margin call&rdquo; for a warning sent before this point. The level at
+            which a warning is sent is the provider&rsquo;s own choice and differs from one to the next, so read the
             account terms for it.
           </p>
         </>
@@ -230,26 +231,26 @@ export const guide: Guide = {
             there may be no trade available near the close-out level, and the position is closed far beyond it.
           </p>
           <p>
-            The clearest case in this site&apos;s data is the Swiss franc. On 15 January 2015 the Swiss National Bank
+            The clearest case in this site&rsquo;s data is the Swiss franc. On 15 January 2015 the Swiss National Bank
             announced that it was{" "}
-            <Ext href={sources.snb}>&quot;discontinuing the minimum exchange rate of CHF 1.20 per euro&quot;</Ext>. The
-            European Central Bank&apos;s reference rate for EUR/CHF was {rateText("EURCHF", "2015-01-14")} on 14 January
+            <Ext href={sources.snb}>&ldquo;discontinuing the minimum exchange rate of CHF 1.20 per euro&rdquo;</Ext>. The
+            European Central Bank&rsquo;s reference rate for EUR/CHF was {rateText("EURCHF", "2015-01-14")} on 14 January
             and {rateText("EURCHF", "2015-01-15")} on 15 January, a fall of{" "}
             {changeText("EURCHF", "2015-01-14", "2015-01-15", { abs: true })} from one published rate to the next. A long
             position at 30:1 that used a whole {fmtMoney(START_BALANCE, "USD", 0)} account as margin would have been
-            closed out after {fmtPct(fullMoveToCloseOut, 2, false)}. A move of that day&apos;s size works out to a loss of
+            closed out after {fmtPct(fullMoveToCloseOut, 2, false)}. A move of that day&rsquo;s size works out to a loss of
             about {fmtMoney(Math.round(francLossAtFull / 100) * 100, "USD", 0)} on paper, several times the account.
           </p>
           <p>
             This is what negative balance protection is for. Where it applies, the account is set back to zero and the
             provider carries the rest. Where it does not, the difference is a debt. The risk statement that US dealers
-            must give under <Ext href={sources.cfr55}>17 CFR 5.5</Ext> says in capitals that &quot;you may lose more than
-            you deposit&quot;.
+            must give under <Ext href={sources.cfr55}>17 CFR 5.5</Ext> says in capitals that &ldquo;you may lose more than
+            you deposit&rdquo;.
           </p>
           <p>
             You can replay those days in the <Link href="/scenarios/swiss-franc-2015">Swiss franc scenario</Link>. The
-            Player closes a position at the day&apos;s published rate, never at the stop or close-out level, so a stop
-            placed 100 pips away on 14 January is filled at the next day&apos;s rate, {pipsText("EURCHF", "2015-01-14", "2015-01-15")} pips lower.
+            Player closes a position at the day&rsquo;s published rate, never at the stop or close-out level, so a stop
+            placed 100 pips away on 14 January is filled at the next day&rsquo;s rate, {pipsText("EURCHF", "2015-01-14", "2015-01-15")} pips lower.
           </p>
         </>
       ),
@@ -264,14 +265,14 @@ export const guide: Guide = {
             is set by how many units you hold and how far away the stop is, and both are your choice.
           </p>
           <p>
-            An example from the Player&apos;s rules: with {fmtMoney(START_BALANCE, "USD", 0)}, a risk of 1% and a stop
+            An example from the Player&rsquo;s rules: with {fmtMoney(START_BALANCE, "USD", 0)}, a risk of 1% and a stop
             150 pips away on EUR/USD, the position is {fmtNumber(sizingUnits)} units. At the rate of{" "}
             {fmtRate(sizingRate, 4)} on {fmtDate("2020-03-02")} that position is worth {fmtMoney(sizingNotional)}, less
             than the account itself, and at 30:1 it ties up {fmtMoney(sizingMargin)} of margin. The same trade is
             possible at 5:1 or at 100:1. Changing the leverage changes the margin, not the risk.
           </p>
           <p>
-            Where high leverage does harm is in what it permits: positions so large that an ordinary day&apos;s move
+            Where high leverage does harm is in what it permits: positions so large that an ordinary day&rsquo;s move
             reaches the close-out level. Regulators introduced the limits after finding that most retail accounts lost
             money, and the figures are in{" "}
             <Link href="/guides/how-many-forex-traders-lose-money">how many retail forex traders lose money</Link>. Sizing
@@ -289,8 +290,8 @@ export const guide: Guide = {
           <p>
             The Player starts at 30:1 and closes a position out when equity falls to 50% of its margin, following the
             ESMA measures. If a loss is larger than the account, the balance is set to zero and the session ends, as
-            negative balance protection would do. You can change the leverage from 1:1 to 100:1 under &quot;Account
-            settings and overlays&quot; on the order ticket, and the ticket shows the margin a trade needs before you
+            negative balance protection would do. You can change the leverage from 1:1 to 100:1 under &ldquo;Account
+            settings and overlays&rdquo; on the order ticket, and the ticket shows the margin a trade needs before you
             place it. The full rules are on <Link href="/methodology">how the Player works</Link>.
           </p>
         </>

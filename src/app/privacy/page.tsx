@@ -9,7 +9,7 @@ const path = "/privacy";
 
 export const metadata = pageMetadata({
   title: "Privacy policy",
-  description: `What ${site.name} collects and what it does not: no accounts, no tracking cookies of its own, visit counts through Vercel Web Analytics, and sessions kept in your browser.`,
+  description: `What ${site.name} collects and what it does not: no accounts, no cookies of its own, visit counts without cookies, and sessions kept in your browser.`,
   path,
 });
 
@@ -31,9 +31,9 @@ export default function PrivacyPage() {
       <h2 id="device">What is kept on your device</h2>
       <p>
         The Player saves a short record of your last ten finished sessions (pair, dates, number of trades and result) in
-        your browser&apos;s local storage, under the name <code>forexplayer:sessions:v1</code>, so that it can list them
-        under the Player. The record never leaves your browser. The &quot;Clear&quot; button above the list deletes it,
-        as does clearing the site&apos;s data in your browser settings. The site sets no cookies of its own.
+        your browser&rsquo;s local storage, under the name <code>forexplayer:sessions:v1</code>, so that it can list them
+        under the Player. The record never leaves your browser. The &ldquo;Clear&rdquo; button above the list deletes it,
+        as does clearing the site&rsquo;s data in your browser settings. The site sets no cookies of its own.
       </p>
 
       <h2 id="analytics">Visit statistics</h2>
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
       <p>
         The site is hosted by Vercel. As with any website, the servers that deliver the pages process technical data
         about each request, including the IP address, in order to deliver the page and keep the service secure.{" "}
-        <Ext href="https://vercel.com/legal/privacy-policy">Vercel&apos;s privacy policy</Ext> describes this.
+        <Ext href="https://vercel.com/legal/privacy-policy">Vercel&rsquo;s privacy policy</Ext> describes this.
       </p>
 
       <h2 id="ads">Advertising</h2>
@@ -63,7 +63,7 @@ export default function PrivacyPage() {
         {activeAffiliates.length > 0
           ? "Some product links are affiliate links, which let the seller know that you arrived from this site."
           : "None of them is an affiliate link at present."}{" "}
-        Once you follow a link, the other site&apos;s own privacy policy applies. See the{" "}
+        Once you follow a link, the other site&rsquo;s own privacy policy applies. See the{" "}
         <Link href="/disclosure">disclosure page</Link>.
       </p>
 

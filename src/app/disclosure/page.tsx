@@ -54,7 +54,7 @@ export default function DisclosurePage() {
       </div>
       <p>
         These products appear on <Link href="/guides/forex-replay-tools-compared">replay tools compared</Link> and on{" "}
-        <Link href="/methodology">how the Player works</Link>. They are described only from their vendors&apos; own
+        <Link href="/methodology">how the Player works</Link>. They are described only from their vendors&rsquo; own
         pages. The site has not used or tested them, and a commission does not change what is said about a product or
         where it appears.
       </p>

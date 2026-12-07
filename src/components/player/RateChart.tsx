@@ -51,7 +51,7 @@ export function RateChart({ pairLabel, decimals, rates, dates, slots, ma20, ma50
   const lastY = yOf(last, scale);
   const pct = (n: number) => `${n / 10}%`;
 
-  // One label per month start, thinned to at most five.
+  // One label per month start, thinned to at most five (every other one is hidden on narrow screens).
   const xLabels: { i: number; text: string }[] = [];
   if (blind) {
     const origin = startAt ?? lastIndex;
@@ -165,8 +165,12 @@ export function RateChart({ pairLabel, decimals, rates, dates, slots, ma20, ma50
 
         {/* Date axis */}
         <div aria-hidden="true" className="absolute bottom-0 left-0 right-[4.4rem] h-5 font-mono text-[0.68rem] text-deck-muted">
-          {shownLabels.map((l) => (
-            <span key={l.i} className="absolute top-1 -translate-x-1/2 whitespace-nowrap" style={{ left: pct(xOf(l.i, total)) }}>
+          {shownLabels.map((l, k) => (
+            <span
+              key={l.i}
+              className={`absolute top-1 -translate-x-1/2 whitespace-nowrap ${k % 2 === 1 ? "hidden sm:inline" : ""}`}
+              style={{ left: pct(xOf(l.i, total)) }}
+            >
               {l.text}
             </span>
           ))}

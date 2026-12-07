@@ -10,7 +10,7 @@ const description =
   "Work out how many units or lots to trade so that a stop of a given size loses a fixed share of your account. Formula, worked examples, eight account currencies.";
 
 export const metadata = pageMetadata({
-  title: "Forex position size calculator: units and lots from your risk",
+  title: "Forex position size calculator: units from your risk",
   description,
   path: "/calculators/position-size",
 });
@@ -51,7 +51,7 @@ export default function Page() {
             </li>
           </ul>
           <p>
-            The rates used for conversion are the European Central Bank&apos;s reference rates of {fmtDate(dataset.lastDate)}.
+            The rates used for conversion are the European Central Bank&rsquo;s reference rates of {fmtDate(dataset.lastDate)}.
             You can type over the rate. <Link href="/guides/position-sizing-one-percent-rule">The 1% rule worked out</Link>{" "}
             goes through the reasoning step by step.
           </p>
@@ -61,11 +61,11 @@ export default function Page() {
         { inputs: "$10,000 account, 1% risk, 50-pip stop, EUR/USD", result: `${units(one.units)} (${fmtLots(one.unitsMicro)} lots)` },
         {
           inputs: `$5,000 account, 2% risk, 40-pip stop, USD/JPY at ${fmtRate(1 / usdPerJpy, 4)}`,
-          result: `${units(two.units)} (${fmtLots(two.unitsMicro)} lots in micro lots)`,
+          result: `${units(two.units)} (${fmtLots(two.unitsMicro)} lots, rounded down to micro lots)`,
         },
         {
           inputs: `$10,000 account, 1% risk, 100-pip stop, EUR/GBP with one pound at $${fmtRate(usdPerGbp, 6)}`,
-          result: `${units(three.units)} (${fmtLots(three.unitsMicro)} lots in micro lots)`,
+          result: `${units(three.units)} (${fmtLots(three.unitsMicro)} lots, rounded down to micro lots)`,
         },
       ]}
       examplesNote={

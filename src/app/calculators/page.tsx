@@ -11,9 +11,9 @@ import { pageMetadata } from "@/lib/seo";
 const path = "/calculators";
 
 export const metadata = pageMetadata({
-  title: "Forex calculators: position size, pip value, margin, risk-reward",
+  title: "Forex calculators: position size, pip value, margin",
   description:
-    "Four free forex calculators that show their working: position size from risk, pip value, margin at any leverage, and the breakeven win rate for a risk-reward ratio.",
+    "Four free forex calculators that show their working: position size from risk, pip value, margin at any leverage, and the breakeven win rate.",
   path,
 });
 
@@ -61,8 +61,8 @@ export default function CalculatorsPage() {
         </ol>
         <h2 id="rates">Where the rates come from</h2>
         <p>
-          Conversions between currencies use the European Central Bank&apos;s euro foreign exchange reference rates of{" "}
-          {fmtDate(dataset.lastDate)}, the latest day in this site&apos;s data. Reference rates are published for
+          Conversions between currencies use the European Central Bank&rsquo;s euro foreign exchange reference rates of{" "}
+          {fmtDate(dataset.lastDate)}, the latest day in this site&rsquo;s data. Reference rates are published for
           information and are not prices at which anyone could trade, so every calculator lets you type your own rate
           over the one it filled in. The same arithmetic runs inside the <Link href="/">Player</Link>, where you can see
           it applied to a trade day by day.

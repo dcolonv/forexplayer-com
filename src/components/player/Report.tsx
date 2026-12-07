@@ -206,6 +206,8 @@ export function Report({ session, series, pair, blind, shareHref, onReplay, onRa
 /** The last ten finished sessions, from this browser's own storage. */
 export function SessionHistory() {
   const sessions = useSyncExternalStore(subscribeSessions, readSessions, serverSessions);
+  // Clearing cannot be undone, so it asks once.
+  const [confirming, setConfirming] = useState(false);
   if (sessions.length === 0) return null;
   return (
     <section aria-labelledby="fp-history-title" className="mt-6">
@@ -213,9 +215,28 @@ export function SessionHistory() {
         <h2 id="fp-history-title" className="wide text-[0.75rem] font-bold text-muted">
           Your last sessions on this device
         </h2>
-        <button type="button" onClick={clearSessions} className="text-[0.85rem] text-muted underline hover:text-ink">
-          Clear
-        </button>
+        {confirming ? (
+          <span className="flex shrink-0 items-baseline gap-3 text-[0.85rem]">
+            <span className="text-muted">Delete this list?</span>
+            <button
+              type="button"
+              onClick={() => {
+                clearSessions();
+                setConfirming(false);
+              }}
+              className="font-semibold text-down-ink underline hover:text-ink"
+            >
+              Delete
+            </button>
+            <button type="button" onClick={() => setConfirming(false)} className="text-muted underline hover:text-ink">
+              Keep
+            </button>
+          </span>
+        ) : (
+          <button type="button" onClick={() => setConfirming(true)} className="shrink-0 text-[0.85rem] text-muted underline hover:text-ink">
+            Clear
+          </button>
+        )}
       </div>
       <div className="table-wrap mt-2">
         <table>

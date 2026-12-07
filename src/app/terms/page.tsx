@@ -40,7 +40,7 @@ export default function TermsPage() {
 
       <h2 id="data">Data and accuracy</h2>
       <p>
-        Exchange rates are the European Central Bank&apos;s euro foreign exchange reference rates, and rates for pairs
+        Exchange rates are the European Central Bank&rsquo;s euro foreign exchange reference rates, and rates for pairs
         without the euro are calculated from them by {site.name}. The ECB publishes its reference rates for information
         purposes only and is not responsible for this site or for those calculations. Care is taken to get the data, the
         calculations and the text right, but all of it is provided as it is, without any guarantee that it is accurate,
@@ -61,8 +61,8 @@ export default function TermsPage() {
       <h2 id="content">Using the content</h2>
       <p>
         You may use the site for your own practice and learning, link to any page, and quote short passages with a link
-        to the page they come from. The text, design and code of the site belong to its publisher. The ECB&apos;s data
-        remains subject to the ECB&apos;s own terms of reuse.
+        to the page they come from. The text, design and code of the site belong to its publisher. The ECB&rsquo;s data
+        remains subject to the ECB&rsquo;s own terms of reuse.
       </p>
 
       <h2 id="links">Links and products</h2>

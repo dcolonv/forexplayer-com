@@ -10,7 +10,7 @@ const description =
   "The value of one pip for any position size in 14 currency pairs, converted to your account currency at the latest ECB reference rates. Formula and examples.";
 
 export const metadata = pageMetadata({
-  title: "Pip value calculator: what one pip is worth in your currency",
+  title: "Pip value calculator: what one pip is worth",
   description,
   path: "/calculators/pip-value",
 });
@@ -39,7 +39,7 @@ export default function Page() {
             When the quote currency is your account currency, as with EUR/USD in a dollar account, the pip value never
             changes: it is {fmtMoney(eurusdLot)} per standard lot. When it is not, the value moves with the exchange
             rate. One pip of a standard lot of USD/JPY is 1,000 yen, and what 1,000 yen is worth in dollars depends on
-            the day. The rates used here are the European Central Bank&apos;s reference rates of{" "}
+            the day. The rates used here are the European Central Bank&rsquo;s reference rates of{" "}
             {fmtDate(dataset.lastDate)}.
           </p>
           <p>

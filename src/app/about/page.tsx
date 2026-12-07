@@ -48,7 +48,7 @@ export default function AboutPage() {
 
       <h2 id="how">How it is made</h2>
       <p>
-        The rates are the European Central Bank&apos;s{" "}
+        The rates are the European Central Bank&rsquo;s{" "}
         <Ext href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">
           euro foreign exchange reference rates
         </Ext>
@@ -66,7 +66,7 @@ export default function AboutPage() {
       <h2 id="who-publishes">Who publishes it</h2>
       <p>
         {site.publisherName ? `${site.name} is published by ${site.publisherName}.` : `${site.name} is an independent publication.`}{" "}
-        It is not a broker, a dealer or an investment adviser, it is not connected to any, and it holds nobody&apos;s
+        It is not a broker, a dealer or an investment adviser, it is not connected to any, and it holds nobody&rsquo;s
         money. Nothing on the site is investment advice. You can reach the editor at{" "}
         <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.
       </p>

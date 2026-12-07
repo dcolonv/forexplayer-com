@@ -10,9 +10,9 @@ import { pageMetadata } from "@/lib/seo";
 const path = "/scenarios";
 
 export const metadata = pageMetadata({
-  title: "Forex scenarios: replay historic currency moves day by day",
+  title: "Forex scenarios: replay historic currency moves",
   description:
-    "Replay eight episodes from currency history, from the euro's low in 2000 to the yen in 2024, on daily ECB reference rates. Each has the dates, the sources and a paper account.",
+    "Replay episodes from currency history, from the euro's low in 2000 to the yen in 2024, on daily ECB reference rates, each with its dates and sources.",
   path,
 });
 
@@ -28,7 +28,7 @@ export default function ScenariosPage() {
       <PageIntro
         crumbs={crumbs}
         title="Forex scenarios to replay"
-        lead="Eight episodes from currency history, each loaded in the Player a few weeks before the event. Trade through them on paper, then read what happened, with every fact linked to the central bank, regulator or newsroom that published it."
+        lead={`${scenarios.length} episodes from currency history, each loaded in the Player a few weeks before the event. Trade through them on paper, then read what happened, with every fact linked to the central bank, regulator or newsroom that published it.`}
       />
       <ul className="grid gap-3 sm:grid-cols-2">
         {ordered.map((s) => (
